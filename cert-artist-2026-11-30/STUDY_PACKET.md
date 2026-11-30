@@ -326,7 +326,7 @@ Answers are at the end of this section.
 
 ## 6. Code samples and honesty
 
-Thirteen objective scripts plus four adjacent scripts live in `/workspace/unity-cert-artist-2026-11-30/code/` and, after the PR, under `Assets/CageSamples/CertArtist/` and `Assets/CageSamples/Editor/CertArtist/` on branch `cert-artist-2026-11-30` of [brickbruce1975-ship-it/unity-learn-cage-samples](https://github.com/brickbruce1975-ship-it/unity-learn-cage-samples). Every script is marked **NOT_RUN** (not compiled in a Unity Editor on this box). They do not touch The Orbit.
+Thirteen objective scripts plus four adjacent scripts live in `/workspace/unity-cert-artist-2026-11-30/code/` and, after the PR, under `Assets/CageSamples/CertArtist/` and `Assets/CageSamples/Editor/CertArtist/` on branch `cert-artist-2026-11-30` of [brickbruce1975-ship-it/unity-learn-cage-samples](https://github.com/brickbruce1975-ship-it/unity-learn-cage-samples). Code commit: brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac. Every script is marked **NOT_RUN** (not compiled in a Unity Editor on this box). They do not touch The Orbit.
 
 ## 7. Sources fetched in this pass
 
