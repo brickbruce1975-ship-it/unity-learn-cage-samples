@@ -38,3 +38,31 @@ Not coded (no code to write): process/catalog facts such as ul.catalog-shape, ul
 ul.badges-need-the-learner, proc.mark-complete-is-not-mastery, proc.machine-readable-refresh, proc.forms-need-real-media,
 proc.reuse-real-work, assets.course-packs-are-not-commercial-licenses, uai.* install/prompting notes, and the not-applicable multiplayer lessons
 (mp.*). Course asset packs are not copied here (learning licence only).
+
+## Unity Certified User: Artist (2026-11-30)
+
+Study packet, official-objective map, and **NOT_RUN** C# samples for the [Unity Certified User: Artist](https://www.credly.com/org/unity/badge/unity-certified-user-artist) exam. Packet: `cert-artist-2026-11-30/STUDY_PACKET.md`. Lessons: `cert-artist-2026-11-30/lessons_cert_artist.json`.
+
+These scripts have not been compiled in a Unity Editor. They do not touch The Orbit. Unity AI stays off.
+
+| Objective | File (Assets) | Status |
+|---|---|---|
+| 1.1 Import FBX/OBJ settings | `Assets/CageSamples/Editor/CertArtist/Obj11_ImportSettings.cs` | NOT_RUN |
+| 1.2 Asset Store configure | `Assets/CageSamples/Editor/CertArtist/Obj12_AssetStoreImport.cs` | NOT_RUN |
+| 1.3 Sprite Editor / 9-slicing | `Assets/CageSamples/Editor/CertArtist/Obj13_SpriteSlicer.cs` | NOT_RUN |
+| 1.4 Mesh vertices, faces, edges | `Assets/CageSamples/CertArtist/Obj14_MeshComponents.cs` | NOT_RUN |
+| 1.5 Animation window / Curve Editor tangents | `Assets/CageSamples/Editor/CertArtist/Obj15_AnimationAndAnimator.cs` | NOT_RUN |
+| 1.6 Prefabs and variants | `Assets/CageSamples/Editor/CertArtist/Obj16_PrefabsAndVariants.cs` | NOT_RUN |
+| 2.1 Transform tools | `Assets/CageSamples/CertArtist/Obj21_TransformTools.cs` | NOT_RUN |
+| 2.2 Greybox primitives | `Assets/CageSamples/CertArtist/Obj22_GreyboxPrototype.cs` | NOT_RUN |
+| 2.3 Terrain layers, paint, diffuse | `Assets/CageSamples/Editor/CertArtist/Obj23_TerrainLandscape.cs` | NOT_RUN |
+| 3.1 Standard Shader materials | `Assets/CageSamples/CertArtist/Obj31_StandardShaderMaterial.cs` | NOT_RUN |
+| 3.2 Lighting shapes and shadows | `Assets/CageSamples/CertArtist/Obj32_LightingSetup.cs` | NOT_RUN |
+| 3.3 Single camera setup | `Assets/CageSamples/CertArtist/Obj33_SingleCameraSetup.cs` | NOT_RUN |
+| 3.4 Render pipeline choice | `Assets/CageSamples/CertArtist/Obj34_RenderPipelineChoice.cs` | NOT_RUN |
+| Adjacent: post-processing volume | `Assets/CageSamples/CertArtist/Adj_PostProcessingVolume.cs` | NOT_RUN |
+| Adjacent: particles | `Assets/CageSamples/CertArtist/Adj_Particles.cs` | NOT_RUN |
+| Adjacent: uGUI 9-sliced Image | `Assets/CageSamples/CertArtist/Adj_UI.cs` | NOT_RUN |
+| Adjacent: Cinemachine follow rig | `Assets/CageSamples/CertArtist/Adj_CinemachineRig.cs` | NOT_RUN |
+
+Standalone copies of the same sources also live in `cert-artist-2026-11-30/code/`.
