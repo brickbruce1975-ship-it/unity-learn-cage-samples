@@ -9,3 +9,15 @@ Unity AI Assistant, Generators, and the `unity ai` CLI stay **off** (they spend 
 Drop the files into a Unity 6 project (the `unity-learn-cage-samples` project already has URP, Cinemachine, uGUI, and an Editor asmdef). Editor-only scripts use `#if UNITY_EDITOR` so they can also live in this folder as standalone sources. In the samples repo they are also copied under `Assets/CageSamples/CertArtist/` and `Assets/CageSamples/Editor/CertArtist/`.
 
 These samples are for learning. They are **not** official exam items, and they do not replace hands-on work in the Editor.
+
+## Gap-closing drills (2026-11-30, later the same day)
+
+Deeper **NOT_RUN** samples for the remaining gaps and partials. Study notes: `../STUDY_NOTES_GAPS.md`.
+
+| Objective | File | Status |
+|---|---|---|
+| 2.3 Terrain layers, mask maps, alphamap paint | `Obj23_TerrainLayersAndMaskMaps.cs` | NOT_RUN |
+| 1.3 Full Rect, borders, Draw Mode Sliced, uGUI Sliced | `Obj13_NineSliceApply.cs` | NOT_RUN |
+| 3.1 Standard vs URP/Lit property map | `Obj31_StandardVsUrpLit.cs` | NOT_RUN |
+| 1.1 Model + Materials importer tabs | `Obj11_ImporterSettingsDrill.cs` | NOT_RUN |
+| 1.2 Asset Store My Assets flow + audit | `Obj12_AssetStoreFlow.cs` | NOT_RUN |

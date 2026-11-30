@@ -354,3 +354,13 @@ Thirteen objective scripts plus four adjacent scripts live in `/workspace/unity-
 - https://unity.com/products/unity-education-grant-license
 - https://learn.unity.com/pathway/creative-core and the other completed-pathway URLs listed in section 3
 - Prior packet: `/workspace/unity-learn-2026-11-28/`
+
+## 8. Follow-up (same day, free only)
+
+Written later on Monday, Nov 30, 2026, America/Chicago.
+
+- Deeper gap notes (Terrain mask maps, 9-slicing, Standard vs URP/Lit, importer, Asset Store): `STUDY_NOTES_GAPS.md`
+- Self-written 43-question / 50-minute practice exam (not official items): `PRACTICE_EXAM.md`
+- What James must do himself for the free Test Drive and the free Unity Educator plan (no CAGE sign-up or SheerID): `FREE_STEPS.md`
+- Syntax check on this box: `SYNTAX_CHECK.md` — 22/22 PARSED and COMPILED_AGAINST_STUBS; **not** COMPILED_AGAINST_UNITY. Compiling in the Editor is the next free step, and it needs James's OK. The Mac was not used.
+

@@ -65,4 +65,12 @@ These scripts have not been compiled in a Unity Editor. They do not touch The Or
 | Adjacent: uGUI 9-sliced Image | `Assets/CageSamples/CertArtist/Adj_UI.cs` | NOT_RUN |
 | Adjacent: Cinemachine follow rig | `Assets/CageSamples/CertArtist/Adj_CinemachineRig.cs` | NOT_RUN |
 
+| 1.1 drill: Model + Materials tabs | `Assets/CageSamples/Editor/CertArtist/Obj11_ImporterSettingsDrill.cs` | NOT_RUN |
+| 1.2 drill: My Assets flow + audit | `Assets/CageSamples/Editor/CertArtist/Obj12_AssetStoreFlow.cs` | NOT_RUN |
+| 1.3 drill: Full Rect + Sliced apply | `Assets/CageSamples/Editor/CertArtist/Obj13_NineSliceApply.cs` | NOT_RUN |
+| 2.3 drill: mask maps + alphamap | `Assets/CageSamples/Editor/CertArtist/Obj23_TerrainLayersAndMaskMaps.cs` | NOT_RUN |
+| 3.1 drill: Standard vs URP/Lit names | `Assets/CageSamples/CertArtist/Obj31_StandardVsUrpLit.cs` | NOT_RUN |
+
+Also in `cert-artist-2026-11-30/`: `STUDY_NOTES_GAPS.md`, `PRACTICE_EXAM.md` (43 self-written questions, not official items), `FREE_STEPS.md`, `SYNTAX_CHECK.md` (22/22 PARSED and COMPILED_AGAINST_STUBS; not COMPILED_AGAINST_UNITY).
+
 Standalone copies of the same sources also live in `cert-artist-2026-11-30/code/`.

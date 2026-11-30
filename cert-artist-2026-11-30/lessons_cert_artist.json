@@ -108,7 +108,8 @@
       "evidence": [
         "official OD PDF 1.1",
         "https://www.pearson.com/content/dam/pearson-sites/shared/documents/pdf/certiport/certiport-unity-digital-artist-exam-objectives.pdf",
-        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/Editor/CertArtist/Obj11_ImportSettings.cs"
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/Editor/CertArtist/Obj11_ImportSettings.cs",
+        "Deeper free drill: code/Obj11_ImporterSettingsDrill.cs (NOT_RUN in Unity; COMPILED_AGAINST_STUBS on the box)"
       ],
       "pathway": "unity-certified-user-artist",
       "verification": "pushed-on-branch",
@@ -116,7 +117,8 @@
       "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
       "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
       "branch": "cert-artist-2026-11-30",
-      "repo_file": "Assets/CageSamples/Editor/CertArtist/Obj11_ImportSettings.cs"
+      "repo_file": "Assets/CageSamples/Editor/CertArtist/Obj11_ImportSettings.cs",
+      "code_drill": "code/Obj11_ImporterSettingsDrill.cs"
     },
     {
       "id": "ucu.artist.1.2-asset-store-configure",
@@ -135,7 +137,8 @@
       "code": "code/Obj12_AssetStoreImport.cs",
       "evidence": [
         "official OD PDF 1.2",
-        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/Editor/CertArtist/Obj12_AssetStoreImport.cs"
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/Editor/CertArtist/Obj12_AssetStoreImport.cs",
+        "Deeper free drill: code/Obj12_AssetStoreFlow.cs (NOT_RUN in Unity; COMPILED_AGAINST_STUBS on the box)"
       ],
       "pathway": "unity-certified-user-artist",
       "verification": "pushed-on-branch",
@@ -143,7 +146,8 @@
       "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
       "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
       "branch": "cert-artist-2026-11-30",
-      "repo_file": "Assets/CageSamples/Editor/CertArtist/Obj12_AssetStoreImport.cs"
+      "repo_file": "Assets/CageSamples/Editor/CertArtist/Obj12_AssetStoreImport.cs",
+      "code_drill": "code/Obj12_AssetStoreFlow.cs"
     },
     {
       "id": "ucu.artist.1.3-sprite-editor-9-slice",
@@ -164,14 +168,16 @@
       "code": "code/Obj13_SpriteSlicer.cs",
       "evidence": [
         "official OD PDF 1.3",
-        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/Editor/CertArtist/Obj13_SpriteSlicer.cs"
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/Editor/CertArtist/Obj13_SpriteSlicer.cs",
+        "Deeper free drill: code/Obj13_NineSliceApply.cs (NOT_RUN in Unity; COMPILED_AGAINST_STUBS on the box)"
       ],
       "pathway": "unity-certified-user-artist",
       "verification": "pushed-on-branch",
       "status_run": "NOT_RUN",
       "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
       "branch": "cert-artist-2026-11-30",
-      "repo_file": "Assets/CageSamples/Editor/CertArtist/Obj13_SpriteSlicer.cs"
+      "repo_file": "Assets/CageSamples/Editor/CertArtist/Obj13_SpriteSlicer.cs",
+      "code_drill": "code/Obj13_NineSliceApply.cs"
     },
     {
       "id": "ucu.artist.1.4-mesh-components",
@@ -321,7 +327,8 @@
       "code": "code/Obj23_TerrainLandscape.cs",
       "evidence": [
         "official OD PDF 2.3",
-        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/Editor/CertArtist/Obj23_TerrainLandscape.cs"
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/Editor/CertArtist/Obj23_TerrainLandscape.cs",
+        "Deeper free drill: code/Obj23_TerrainLayersAndMaskMaps.cs (NOT_RUN in Unity; COMPILED_AGAINST_STUBS on the box)"
       ],
       "pathway": "unity-certified-user-artist",
       "verification": "pushed-on-branch",
@@ -329,7 +336,8 @@
       "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
       "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
       "branch": "cert-artist-2026-11-30",
-      "repo_file": "Assets/CageSamples/Editor/CertArtist/Obj23_TerrainLandscape.cs"
+      "repo_file": "Assets/CageSamples/Editor/CertArtist/Obj23_TerrainLandscape.cs",
+      "code_drill": "code/Obj23_TerrainLayersAndMaskMaps.cs"
     },
     {
       "id": "ucu.artist.3.1-standard-shader-properties",
@@ -350,7 +358,8 @@
       "code": "code/Obj31_StandardShaderMaterial.cs",
       "evidence": [
         "official OD PDF 3.1",
-        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/CertArtist/Obj31_StandardShaderMaterial.cs"
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/CertArtist/Obj31_StandardShaderMaterial.cs",
+        "Deeper free drill: code/Obj31_StandardVsUrpLit.cs (NOT_RUN in Unity; COMPILED_AGAINST_STUBS on the box)"
       ],
       "pathway": "unity-certified-user-artist",
       "verification": "pushed-on-branch",
@@ -358,7 +367,8 @@
       "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
       "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
       "branch": "cert-artist-2026-11-30",
-      "repo_file": "Assets/CageSamples/CertArtist/Obj31_StandardShaderMaterial.cs"
+      "repo_file": "Assets/CageSamples/CertArtist/Obj31_StandardShaderMaterial.cs",
+      "code_drill": "code/Obj31_StandardVsUrpLit.cs"
     },
     {
       "id": "ucu.artist.3.2-light-shapes-and-shadows",
@@ -556,5 +566,11 @@
     }
   ],
   "code_commit": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
-  "branch": "cert-artist-2026-11-30"
+  "branch": "cert-artist-2026-11-30",
+  "follow_up_written_local": "2026-11-30 11:32 AM America/Chicago",
+  "practice_exam": "PRACTICE_EXAM.md",
+  "gap_notes": "STUDY_NOTES_GAPS.md",
+  "free_steps": "FREE_STEPS.md",
+  "syntax_check": "SYNTAX_CHECK.md",
+  "syntax_check_summary": "22/22 PARSED, 22/22 COMPILED_AGAINST_STUBS, 0/22 COMPILED_AGAINST_UNITY"
 }
