@@ -1,0 +1,14 @@
+{
+ "schema": "cage.learning_process.v1",
+ "domain": "unity-certification",
+ "task": "coded-certification-practice",
+ "created": 1796050007.3735714,
+ "milestones": [
+  {
+   "name": "Verified the offline delivery surface; Unity project supplied with Editor entry points and a pending runtime check.",
+   "t": 1796050007.3743882,
+   "seq": 2
+  }
+ ],
+ "memory_dir": null
+}

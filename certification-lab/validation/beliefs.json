@@ -1,0 +1,16 @@
+{
+ "offline-trainer": {
+  "statement": "Portable practice can exercise original scenarios and preserve browser progress without an account.",
+  "kind": "rule",
+  "since": 0,
+  "retired": null,
+  "history": []
+ },
+ "unity-runtime": {
+  "statement": "Unity Editor compilation and player builds have been verified.",
+  "kind": "rule",
+  "since": 0,
+  "retired": null,
+  "history": []
+ }
+}

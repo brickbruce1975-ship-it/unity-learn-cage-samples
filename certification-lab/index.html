@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unity Certification Lab</title><link rel="stylesheet" href="style.css">
+<script defer src="objectives.js"></script><script defer src="engine.js"></script><script defer src="app.js"></script>
+</head><body><main>
+<header><p>Independent practice kit</p><h1>Unity Certification Lab</h1><p>Review public exam domains, practice with original scenarios, then run the companion C# labs in Unity.</p></header>
+<section aria-labelledby="practice"><h2 id="practice">Practice by certification</h2>
+<label for="track">Certification</label><select id="track"></select>
+<p id="source"></p><p id="progress" aria-live="polite"></p>
+<div id="card"></div><button type="button" id="next">Next scenario</button></section>
+<section aria-labelledby="playground"><h2 id="playground">Code playground</h2>
+<details open><summary>Game state machine</summary><p>Try an invalid transition, then start, add a point and finish.</p>
+<div id="state-actions"><button>start</button><button>score</button><button>finish</button><button>reset</button></div><p id="state" role="status"></p></details>
+<details><summary>Controller dead zone</summary><label for="axis">Raw axis</label> <input id="axis" type="range" min="-1" max="1" value="0" step=".01"><p id="axis-result" role="status"></p></details>
+<details><summary>Industrial part ingestion</summary><label for="catalog">Part records (JSON)</label>
+<textarea id="catalog" rows="4">[{"id":"A-01","label":"Mount","massKg":1.2},{"id":"B-02","label":"Cover","massKg":0.4}]</textarea><button id="import">Validate catalog</button><p id="catalog-result" role="status"></p></details>
+<details><summary>Release evidence gate</summary><label for="release">Build evidence fields (JSON)</label>
+<textarea id="release" rows="5">{"revision":"","target":"WebGL","editor":"Unity 6","artifact":"","evidence":""}</textarea><button id="validate">Check required fields</button><p id="release-result" role="status"></p></details>
+</section>
+</main></body></html>
