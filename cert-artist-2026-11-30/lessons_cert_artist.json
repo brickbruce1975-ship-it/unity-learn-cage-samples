@@ -1,0 +1,576 @@
+{
+  "schema": "cage.unity_learn_lessons_packet.v1",
+  "title": "CAGE Lessons Packet \u2014 Unity Certified User: Artist",
+  "written_local": "2026-11-30 11:15 AM America/Chicago",
+  "badge": "https://www.credly.com/org/unity/badge/unity-certified-user-artist",
+  "exam_name": "Unity Certified User: Artist",
+  "exam_code": null,
+  "exam_code_note": "No exam code was listed on the official pages fetched in this pass.",
+  "official_objectives_pdf": "https://www.pearson.com/content/dam/pearson-sites/shared/documents/pdf/certiport/certiport-unity-digital-artist-exam-objectives.pdf",
+  "official_objectives_pdf_redirect": "https://certiport.pearsonvue.com/fc/unity/artist",
+  "account_note": "James's Unity Learn account arsenalentertainmentinc has 5 pathways marked complete and XP 29,490 as of COMPLETION_RECEIPT.md 5:36 PM CT Nov 28, 2026. Those Editor exercises were NOT_RUN.",
+  "honesty": {
+    "editor_exercises": "All cert-artist sample scripts in this packet are NOT_RUN: they have not been compiled or played in a Unity Editor on this box.",
+    "coverage": "Covered/partial/gap means free Unity Learn content in a completed pathway maps to the official objective, not that Editor mastery was demonstrated.",
+    "exam": "CAGE did not purchase a voucher, create a Certiport account, schedule an exam, or issue a badge. The Credly badge requires James to pass the official exam himself.",
+    "orbit": "Orbit was not edited. Dev stays paused and muted."
+  },
+  "pathways_complete_used_for_coverage": [
+    "Unity Essentials",
+    "Junior Programmer",
+    "Creative Core",
+    "Game Development",
+    "VR Development"
+  ],
+  "coverage_counts": {
+    "official_objectives": 13,
+    "covered": 8,
+    "partial": 3,
+    "gap": 2,
+    "adjacent_lessons": 4,
+    "criteria_lesson": 1
+  },
+  "top_gaps": [
+    "1.3 Sprite Editor and 9-slicing",
+    "2.3 Terrain tool (mask maps, texture painting, diffuse)",
+    "3.1 Standard Shader specifically (Creative Core used URP/Lit)"
+  ],
+  "tag_definitions": {
+    "applied-in-Orbit": "The skill is present in The Orbit desktop project, evidenced by a named commit SHA on a repository (file, flag, or source-inspection at that revision).",
+    "applied-local-unpushed": "The skill is present only as a local unpushed patch or stills on this box, not on any repo SHA.",
+    "applicable-next": "The skill is reusable on Orbit or a related shipping path, but is not evidenced as already done in Orbit. Also used for cert-study lessons whose sample code is not yet on a repo SHA.",
+    "not-applicable": "The skill belongs to a platform or product shape the current Orbit desktop coaster does not use (for example a 2D spritesheet workflow).",
+    "pushed-on-branch": "Code is on a repo SHA on a feature branch but not merged to main runtime; cite repo + SHA + file. Verification string: 'pushed-on-branch'."
+  },
+  "prior_packet": "/workspace/unity-learn-2026-11-28/",
+  "sources": [
+    "https://www.credly.com/org/unity/badge/unity-certified-user-artist",
+    "https://unity.com/products/unity-certifications",
+    "https://certiport.pearsonvue.com/Certifications/Unity/Certified-User/Certify.aspx",
+    "https://www.pearson.com/content/dam/pearson-sites/shared/documents/pdf/certiport/certiport-unity-digital-artist-exam-objectives.pdf",
+    "https://certiport.pearsonvue.com/Educator-resources/Exam-details/Exam-lengths?ot=collapseUnity",
+    "https://certiport.pearsonvue.com/Educator-resources/Exam-policies/Scoring.aspx",
+    "https://certiport.pearsonvue.com/Educator-resources/Exam-policies/Retake.aspx",
+    "https://store.certiport.com/unity-voucher-retake/p/12006407",
+    "https://store.certiport.com/p/12009499",
+    "https://unity.com/products/unity-educator",
+    "/workspace/unity-learn-2026-11-28/CAGE_LESSONS_PACKET.md"
+  ],
+  "lesson_count_total": 18,
+  "lesson_count_by_tag": {
+    "applicable-next": 1,
+    "pushed-on-branch": 17
+  },
+  "lesson_count_by_coverage": {
+    "n/a": 1,
+    "partial": 3,
+    "gap": 2,
+    "covered": 8,
+    "adjacent": 4
+  },
+  "lessons": [
+    {
+      "id": "ucu.artist.criteria-and-cost",
+      "title": "The Credly Artist badge is a paid, proctored Certiport exam \u2014 not a Unity Learn pathway badge",
+      "what": "Earn the Unity Certified User: Artist Credly badge only by passing the official exam (expected 150 hours of Unity use and training; no degree required). US store price shown was $130 for a voucher with retake, plus a possible CATC proctoring fee or $30 for Thrive remote proctoring (18+). No public individual teacher exam coupon was listed. Unity Learn, the Test Drive demo, the Unity Educator plan (software), and school site licenses are the free or discounted routes.",
+      "why": "James is a teacher on a tight budget. Spending on a voucher should wait until the gaps are practiced in the Editor.",
+      "tag": "applicable-next",
+      "coverage": "n/a",
+      "official_objective": null,
+      "evidence": [
+        "https://www.credly.com/org/unity/badge/unity-certified-user-artist",
+        "https://store.certiport.com/unity-voucher-retake/p/12006407",
+        "https://store.certiport.com/p/12009499",
+        "https://unity.com/products/unity-educator",
+        "https://certiport.pearsonvue.com/Buy/School.aspx"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "verified",
+      "status_run": "NOT_RUN",
+      "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only."
+    },
+    {
+      "id": "ucu.artist.1.1-import-fbx-obj",
+      "title": "Set FBX/OBJ importer scale, normals, and material remaps when bringing in a mesh and its textures",
+      "what": "On the model importer, set scale (and use-file-scale), import or calculate Mikk tangents for normal maps, and remap materials and associated textures. A 100x scale error or missing textures is usually an importer setting, not a scene bug.",
+      "why": "Official objective 1.1. Essentials covers getting 3D assets but not a deep importer-settings drill (partial).",
+      "tag": "pushed-on-branch",
+      "coverage": "partial",
+      "official_objective": "1.1",
+      "free_learn": [
+        "https://learn.unity.com/tutorial/importing-assets-2019-3",
+        "https://learn.unity.com/course/essentials-of-unity/unit/essentials-of-real-time-3d/tutorial/get-3d-assets?version=2021.3"
+      ],
+      "existing_lessons": [
+        "maya.fbx-roundtrip-lods-and-maps"
+      ],
+      "code": "code/Obj11_ImportSettings.cs",
+      "evidence": [
+        "official OD PDF 1.1",
+        "https://www.pearson.com/content/dam/pearson-sites/shared/documents/pdf/certiport/certiport-unity-digital-artist-exam-objectives.pdf",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/Editor/CertArtist/Obj11_ImportSettings.cs",
+        "Deeper free drill: code/Obj11_ImporterSettingsDrill.cs (NOT_RUN in Unity; COMPILED_AGAINST_STUBS on the box)"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/Editor/CertArtist/Obj11_ImportSettings.cs",
+      "code_drill": "code/Obj11_ImporterSettingsDrill.cs"
+    },
+    {
+      "id": "ucu.artist.1.2-asset-store-configure",
+      "title": "After an Asset Store import, configure scale and fix pipeline-mismatched (magenta) materials",
+      "what": "Download and import from Package Manager / My Assets, then audit the folder: model scale, textures, and materials that do not match the project's render pipeline.",
+      "why": "Official objective 1.2. Essentials shows getting assets; configure-after-import is the gap (partial).",
+      "tag": "pushed-on-branch",
+      "coverage": "partial",
+      "official_objective": "1.2",
+      "free_learn": [
+        "https://learn.unity.com/course/essentials-of-unity/unit/essentials-of-real-time-3d/tutorial/get-3d-assets?version=2021.3"
+      ],
+      "existing_lessons": [
+        "assets.course-packs-are-not-commercial-licenses"
+      ],
+      "code": "code/Obj12_AssetStoreImport.cs",
+      "evidence": [
+        "official OD PDF 1.2",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/Editor/CertArtist/Obj12_AssetStoreImport.cs",
+        "Deeper free drill: code/Obj12_AssetStoreFlow.cs (NOT_RUN in Unity; COMPILED_AGAINST_STUBS on the box)"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/Editor/CertArtist/Obj12_AssetStoreImport.cs",
+      "code_drill": "code/Obj12_AssetStoreFlow.cs"
+    },
+    {
+      "id": "ucu.artist.1.3-sprite-editor-9-slice",
+      "title": "Slice a spritesheet in the Sprite Editor and set 9-slice borders so UI or 2D sprites stretch cleanly",
+      "what": "Import as Sprite (2D and UI), slice in the default Sprite Editor, set L/B/R/T borders, and use a Sliced Image or SpriteRenderer so only the centre scales.",
+      "why": "Official objective 1.3. Not a dedicated mission in the five completed pathways (gap). Orbit's 2D stack lesson does not make this exam skill skippable.",
+      "tag": "pushed-on-branch",
+      "orbit": "The 2D essentials / spritesheet stack does not transfer as-is to the HDRP 3D Orbit ride (ue.2d-stack-is-separate). The skill still matters for the Artist exam.",
+      "coverage": "gap",
+      "official_objective": "1.3",
+      "free_learn": [
+        "https://learn.unity.com/course/developing-interactive-user-interfaces-toolkit-2019-2/tutorial/using-9-slicing-for-scalable-sprites",
+        "https://learn.unity.com/pathway/creative-core/unit/creative-core-ui/tutorial/create-a-menu-background-with-images-3"
+      ],
+      "existing_lessons": [
+        "ue.2d-stack-is-separate"
+      ],
+      "code": "code/Obj13_SpriteSlicer.cs",
+      "evidence": [
+        "official OD PDF 1.3",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/Editor/CertArtist/Obj13_SpriteSlicer.cs",
+        "Deeper free drill: code/Obj13_NineSliceApply.cs (NOT_RUN in Unity; COMPILED_AGAINST_STUBS on the box)"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/Editor/CertArtist/Obj13_SpriteSlicer.cs",
+      "code_drill": "code/Obj13_NineSliceApply.cs"
+    },
+    {
+      "id": "ucu.artist.1.4-mesh-components",
+      "title": "Read a mesh as vertices, polygon (triangle) faces, and edges",
+      "what": "A Unity mesh is vertices plus a triangle index list. Face count is indices/3. Unique edges are the unique unordered vertex pairs. Hard edges and UV splits raise the vertex count.",
+      "why": "Official objective 1.4. Covered in Creative Core 'Explore meshes and rendering.'",
+      "tag": "pushed-on-branch",
+      "coverage": "covered",
+      "official_objective": "1.4",
+      "free_learn": [
+        "https://learn.unity.com/pathway/creative-core/unit/shaders-and-materials/tutorial/explore-meshes-and-rendering"
+      ],
+      "existing_lessons": [],
+      "code": "code/Obj14_MeshComponents.cs",
+      "evidence": [
+        "official OD PDF 1.4",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/CertArtist/Obj14_MeshComponents.cs"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/CertArtist/Obj14_MeshComponents.cs"
+    },
+    {
+      "id": "ucu.artist.1.5-animation-curve-tangents",
+      "title": "Create keyframes in the Animation window and change Curve Editor tangents (Auto, Linear, Free/Broken)",
+      "what": "The Animation window is the exam tool. Tangents control how a curve arrives at and leaves a key. Hook the resulting clip to an Animator Controller for playback.",
+      "why": "Official objective 1.5. Covered by the Creative Core Animation mission; still drill tangent modes in the Editor.",
+      "tag": "pushed-on-branch",
+      "coverage": "covered",
+      "official_objective": "1.5",
+      "free_learn": [
+        "https://learn.unity.com/pathway/creative-core"
+      ],
+      "existing_lessons": [
+        "cc.animation-and-vfx-not-invented",
+        "anim.animator-states-blends-and-events"
+      ],
+      "code": "code/Obj15_AnimationAndAnimator.cs",
+      "evidence": [
+        "official OD PDF 1.5",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/Editor/CertArtist/Obj15_AnimationAndAnimator.cs"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/Editor/CertArtist/Obj15_AnimationAndAnimator.cs"
+    },
+    {
+      "id": "ucu.artist.1.6-prefabs-and-variants",
+      "title": "Create, modify, and utilize Prefabs; use a Variant when only some properties should override the base",
+      "what": "Save a configured object as a prefab, instantiate it, and edit the prefab asset so instances update. A Prefab Variant overrides selected properties (for example scale and a child light) and keeps a live link to the base.",
+      "why": "Official objective 1.6. Covered in Essentials and Junior Programmer. Variants are useful practice; the official text says Prefabs.",
+      "tag": "pushed-on-branch",
+      "coverage": "covered",
+      "official_objective": "1.6",
+      "free_learn": [
+        "https://learn.unity.com/tutorial/prefabs-e"
+      ],
+      "existing_lessons": [],
+      "code": "code/Obj16_PrefabsAndVariants.cs",
+      "evidence": [
+        "official OD PDF 1.6",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/Editor/CertArtist/Obj16_PrefabsAndVariants.cs"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/Editor/CertArtist/Obj16_PrefabsAndVariants.cs"
+    },
+    {
+      "id": "ucu.artist.2.1-transform-tools",
+      "title": "Use the Scene Transform tools and the Transform component as the same local position, rotation, and scale data",
+      "what": "W/E/R/T tools edit the Transform component. The Inspector shows local values; world values change with the parent. Play-mode Transform edits are discarded unless saved outside Play.",
+      "why": "Official objective 2.1. Covered in Unity Essentials.",
+      "tag": "pushed-on-branch",
+      "coverage": "covered",
+      "official_objective": "2.1",
+      "free_learn": [
+        "https://learn.unity.com/pathway/unity-essentials"
+      ],
+      "existing_lessons": [
+        "ue.play-mode-vs-saved-config"
+      ],
+      "code": "code/Obj21_TransformTools.cs",
+      "evidence": [
+        "official OD PDF 2.1",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/CertArtist/Obj21_TransformTools.cs"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/CertArtist/Obj21_TransformTools.cs"
+    },
+    {
+      "id": "ucu.artist.2.2-greybox-primitives",
+      "title": "Prototype a scene as a grey box from primitives or cheap low-poly meshes before spending art time",
+      "what": "Block floors, walls, and markers with Unity primitives or low-poly stand-ins, then play the path. Replace volumes with finished meshes only after the layout works.",
+      "why": "Official objective 2.2. Covered in Creative Core Prototyping and packet ul.greybox-first.",
+      "tag": "pushed-on-branch",
+      "coverage": "covered",
+      "official_objective": "2.2",
+      "free_learn": [
+        "https://learn.unity.com/pathway/creative-core"
+      ],
+      "existing_lessons": [
+        "ul.greybox-first",
+        "cc.prototype-validation"
+      ],
+      "code": "code/Obj22_GreyboxPrototype.cs",
+      "evidence": [
+        "official OD PDF 2.2",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/CertArtist/Obj22_GreyboxPrototype.cs"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/CertArtist/Obj22_GreyboxPrototype.cs"
+    },
+    {
+      "id": "ucu.artist.2.3-terrain-layers-and-paint",
+      "title": "Sculpt a Terrain, add layers with diffuse (and mask) maps, and paint the splat blend",
+      "what": "Use the Terrain tool to raise a heightmap, create Terrain Layers (diffuse / albedo and optional mask maps), and paint textures so materials change across the landscape.",
+      "why": "Official objective 2.3. Gap: not a dedicated mission in the five completed pathways. Free older Learn course exists.",
+      "tag": "pushed-on-branch",
+      "coverage": "gap",
+      "official_objective": "2.3",
+      "free_learn": [
+        "https://learn.unity.com/course/introduction-to-terrain-editor/tutorial/working-with-the-terrain-editor-1?version=2019.4"
+      ],
+      "existing_lessons": [],
+      "code": "code/Obj23_TerrainLandscape.cs",
+      "evidence": [
+        "official OD PDF 2.3",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/Editor/CertArtist/Obj23_TerrainLandscape.cs",
+        "Deeper free drill: code/Obj23_TerrainLayersAndMaskMaps.cs (NOT_RUN in Unity; COMPILED_AGAINST_STUBS on the box)"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/Editor/CertArtist/Obj23_TerrainLandscape.cs",
+      "code_drill": "code/Obj23_TerrainLayersAndMaskMaps.cs"
+    },
+    {
+      "id": "ucu.artist.3.1-standard-shader-properties",
+      "title": "Edit a Standard Shader material's albedo, specular, transparency, and normal \u2014 and do not confuse it with URP/Lit",
+      "what": "On the Built-in Standard Shader, albedo is the base colour/texture, specular/smoothness describe highlights, a normal map adds surface detail, and Fade/Transparent rendering mode plus alpha makes a surface see-through. Creative Core uses URP/Lit; the exam names Standard. Materials must match the active pipeline.",
+      "why": "Official objective 3.1. Partial: materials craft is covered, the Standard Shader name is the gap.",
+      "tag": "pushed-on-branch",
+      "coverage": "partial",
+      "official_objective": "3.1",
+      "free_learn": [
+        "https://learn.unity.com/pathway/creative-core/unit/shaders-and-materials/tutorial/manage-materials-in-a-project?version=2021.3",
+        "https://learn.unity.com/pathway/creative-core"
+      ],
+      "existing_lessons": [
+        "cc.materials-match-the-pipeline",
+        "ul.render-pipeline-default"
+      ],
+      "code": "code/Obj31_StandardShaderMaterial.cs",
+      "evidence": [
+        "official OD PDF 3.1",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/CertArtist/Obj31_StandardShaderMaterial.cs",
+        "Deeper free drill: code/Obj31_StandardVsUrpLit.cs (NOT_RUN in Unity; COMPILED_AGAINST_STUBS on the box)"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/CertArtist/Obj31_StandardShaderMaterial.cs",
+      "code_drill": "code/Obj31_StandardVsUrpLit.cs"
+    },
+    {
+      "id": "ucu.artist.3.2-light-shapes-and-shadows",
+      "title": "Identify directional, point, spot, and area (rectangle) lights, and the shadow and range settings that go with each",
+      "what": "Directional is the sun/moon (direction, main shadows). Point is omnidirectional with a range. Spot is a cone (angle and range). Area/Rectangle has a size and is often baked. Know shadow mode and intensity.",
+      "why": "Official objective 3.2. Covered in the Creative Core Lighting mission.",
+      "tag": "pushed-on-branch",
+      "coverage": "covered",
+      "official_objective": "3.2",
+      "free_learn": [
+        "https://learn.unity.com/pathway/creative-core"
+      ],
+      "existing_lessons": [
+        "ue.compose-the-shot"
+      ],
+      "code": "code/Obj32_LightingSetup.cs",
+      "evidence": [
+        "official OD PDF 3.2",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/CertArtist/Obj32_LightingSetup.cs"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/CertArtist/Obj32_LightingSetup.cs"
+    },
+    {
+      "id": "ucu.artist.3.3-single-camera-setup",
+      "title": "Set up a single camera: perspective vs isometric/orthographic, FOV or ortho size, clip planes, background, and culling mask",
+      "what": "A standard shot is perspective with a field of view. An isometric shot is usually orthographic, rotated, and framed with orthographic size. Near/far clip planes slice the view; the culling mask chooses layers; clear flags and background colour fill what is empty.",
+      "why": "Official objective 3.3. Covered in Creative Core Cameras; still drill every Inspector field.",
+      "tag": "pushed-on-branch",
+      "coverage": "covered",
+      "official_objective": "3.3",
+      "free_learn": [
+        "https://learn.unity.com/pathway/creative-core"
+      ],
+      "existing_lessons": [
+        "ue.compose-the-shot",
+        "cc.camera-readability"
+      ],
+      "code": "code/Obj33_SingleCameraSetup.cs",
+      "evidence": [
+        "official OD PDF 3.3",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/CertArtist/Obj33_SingleCameraSetup.cs"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/CertArtist/Obj33_SingleCameraSetup.cs"
+    },
+    {
+      "id": "ucu.artist.3.4-choose-render-pipeline",
+      "title": "Given a scenario, choose Built-in, URP, or HDRP, and keep materials on that pipeline",
+      "what": "Built-in fits older or simple Standard Shader work. URP fits mobile, 2D, cross-platform, and most current Learn content. HDRP fits high-end desktop/console cinematic work (The Orbit is HDRP). Do not paste URP values into HDRP.",
+      "why": "Official objective 3.4. Covered conceptually in Essentials, Creative Core, and existing packet lessons.",
+      "tag": "pushed-on-branch",
+      "coverage": "covered",
+      "official_objective": "3.4",
+      "free_learn": [
+        "https://learn.unity.com/pathway/unity-essentials",
+        "https://learn.unity.com/pathway/creative-core"
+      ],
+      "existing_lessons": [
+        "ul.render-pipeline-default",
+        "cc.materials-match-the-pipeline"
+      ],
+      "code": "code/Obj34_RenderPipelineChoice.cs",
+      "evidence": [
+        "official OD PDF 3.4",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/CertArtist/Obj34_RenderPipelineChoice.cs"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/CertArtist/Obj34_RenderPipelineChoice.cs"
+    },
+    {
+      "id": "ucu.artist.adj-post-processing-volume",
+      "title": "Build a post-processing grade as a named Volume profile, one override at a time",
+      "what": "A global or local Volume holds Bloom, color adjustments, and similar overrides. Add one effect at a time and check a still. This is Creative Core / adjacent, not an official OD item.",
+      "why": "Helps lighting work; not in the official 13 objectives.",
+      "tag": "pushed-on-branch",
+      "coverage": "adjacent",
+      "official_objective": null,
+      "free_learn": [
+        "https://learn.unity.com/pathway/creative-core"
+      ],
+      "existing_lessons": [
+        "cc.night-grade-on-a-named-volume"
+      ],
+      "code": "code/Adj_PostProcessingVolume.cs",
+      "evidence": [
+        "Creative Core Post-processing mission; not in the official OD PDF",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/CertArtist/Adj_PostProcessingVolume.cs"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/CertArtist/Adj_PostProcessingVolume.cs"
+    },
+    {
+      "id": "ucu.artist.adj-particles",
+      "title": "Configure a Particle System burst or loop and hook Play to a gameplay event",
+      "what": "Set duration, looping, shape, and a burst or rate, then play it from the same event that should show the effect. Adjacent to Creative Core VFX, not an official OD item.",
+      "why": "Useful artist skill; not in the official 13 objectives.",
+      "tag": "pushed-on-branch",
+      "coverage": "adjacent",
+      "official_objective": null,
+      "free_learn": [
+        "https://learn.unity.com/pathway/creative-core"
+      ],
+      "existing_lessons": [
+        "cc.animation-and-vfx-not-invented",
+        "jp.sound-effects-and-particles"
+      ],
+      "code": "code/Adj_Particles.cs",
+      "evidence": [
+        "Creative Core VFX mission; not in the official OD PDF",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/CertArtist/Adj_Particles.cs"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/CertArtist/Adj_Particles.cs"
+    },
+    {
+      "id": "ucu.artist.adj-ui-sliced-image",
+      "title": "Build a uGUI canvas that uses a 9-sliced Image",
+      "what": "A Screen Space Overlay canvas plus an Image set to Sliced uses the Sprite Editor borders from objective 1.3. Adjacent UI practice, not a separate official OD item.",
+      "why": "Ties 1.3 to a visible UI result.",
+      "tag": "pushed-on-branch",
+      "orbit": "uGUI canvas practice is exam-adjacent. The Orbit desktop ride is not a 2D UI course project.",
+      "coverage": "adjacent",
+      "official_objective": null,
+      "free_learn": [
+        "https://learn.unity.com/pathway/creative-core/unit/creative-core-ui/tutorial/create-a-menu-background-with-images-3"
+      ],
+      "existing_lessons": [
+        "ue.2d-stack-is-separate"
+      ],
+      "code": "code/Adj_UI.cs",
+      "evidence": [
+        "Creative Core UI; not in the official OD PDF as a standalone item",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/CertArtist/Adj_UI.cs"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/CertArtist/Adj_UI.cs"
+    },
+    {
+      "id": "ucu.artist.adj-cinemachine-rig",
+      "title": "A Cinemachine Brain plus a follow virtual camera can drive the Main Camera \u2014 the exam still tests the Camera component",
+      "what": "Official objective 3.3 is a single Camera (FOV, clip, culling, isometric vs standard). Cinemachine is extra production practice and must not be used to rewrite The Orbit ride camera.",
+      "why": "Adjacent Creative Core / catalog skill, not an official OD item.",
+      "tag": "pushed-on-branch",
+      "orbit": "Applicable as a teaching rig only. Do not rewrite The Orbit ride camera or RideSpline.",
+      "coverage": "adjacent",
+      "official_objective": null,
+      "free_learn": [
+        "https://learn.unity.com/pathway/creative-core"
+      ],
+      "existing_lessons": [
+        "cine.brain-and-virtual-cameras",
+        "cc.camera-readability"
+      ],
+      "code": "code/Adj_CinemachineRig.cs",
+      "evidence": [
+        "Creative Core Cameras / catalog Cinemachine lessons; not in the official OD PDF",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac, cert-artist-2026-11-30, Assets/CageSamples/CertArtist/Adj_CinemachineRig.cs"
+      ],
+      "pathway": "unity-certified-user-artist",
+      "verification": "pushed-on-branch",
+      "status_run": "NOT_RUN",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+      "branch": "cert-artist-2026-11-30",
+      "repo_file": "Assets/CageSamples/CertArtist/Adj_CinemachineRig.cs"
+    }
+  ],
+  "code_commit": "brickbruce1975-ship-it/unity-learn-cage-samples@71d1b5929b39b20b11fa24778389c75d027179ac",
+  "branch": "cert-artist-2026-11-30",
+  "follow_up_written_local": "2026-11-30 11:32 AM America/Chicago",
+  "practice_exam": "PRACTICE_EXAM.md",
+  "gap_notes": "STUDY_NOTES_GAPS.md",
+  "free_steps": "FREE_STEPS.md",
+  "syntax_check": "SYNTAX_CHECK.md",
+  "syntax_check_summary": "22/22 PARSED, 22/22 COMPILED_AGAINST_STUBS, 0/22 COMPILED_AGAINST_UNITY"
+}
