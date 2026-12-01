@@ -6,7 +6,7 @@ Prompt: [t1093u] "learn all and code https://www.realityscan.com/download".
 
 This packet is study and sample code only. **Orbit stays paused and muted.** The RealityScan installer was not downloaded. No Epic account, mobile install, seat purchase, or trial was started. Unity AI stayed off. Free compute only.
 
-Repo target (draft PR, unmerged): `brickbruce1975-ship-it/unity-learn-cage-samples`, branch `realityscan-2026-11-30`. The head SHA is filled in after the push (`lessons.json` field `code_commit`).
+Repo: `brickbruce1975-ship-it/unity-learn-cage-samples@9edc48cf3569727a380fc639ed83a24999ba3a19`, branch `realityscan-2026-11-30` (draft PR, unmerged). A follow-up stamp commit on the same branch may update `lessons.json` metadata; the code files landed in that SHA.
 
 ---
 

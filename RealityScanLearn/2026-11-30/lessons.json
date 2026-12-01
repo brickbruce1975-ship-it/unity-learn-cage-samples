@@ -54,7 +54,7 @@
   },
   "lesson_count_official": 16,
   "lesson_count_catalog": 213,
-  "code_commit": "PENDING_PUSH",
+  "code_commit": "brickbruce1975-ship-it/unity-learn-cage-samples@9edc48cf3569727a380fc639ed83a24999ba3a19",
   "branch": "realityscan-2026-11-30",
   "lessons": [
     {
@@ -130,14 +130,18 @@
         "https://dev.epicgames.com/documentation/en-us/realityscan/reconstruction-commands",
         "https://dev.epicgames.com/documentation/en-us/realityscan/model-tools",
         "https://dev.epicgames.com/documentation/en-us/realityscan/all-commands",
-        "code/generate_realityscan_cli.py"
+        "code/generate_realityscan_cli.py",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@9edc48cf3569727a380fc639ed83a24999ba3a19, realityscan-2026-11-30, RealityScanLearn/2026-11-30/code/generate_realityscan_cli.py"
       ],
       "official_objective": "cli",
       "status_run": "NOT_RUN",
       "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
       "verification": "pushed-on-branch",
       "code": "code/generate_realityscan_cli.py",
-      "pathway": "realityscan-desktop-cli"
+      "pathway": "realityscan-desktop-cli",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@9edc48cf3569727a380fc639ed83a24999ba3a19",
+      "branch": "realityscan-2026-11-30",
+      "repo_file": "RealityScanLearn/2026-11-30/code/generate_realityscan_cli.py"
     },
     {
       "id": "rs.simplify-lod-set",
@@ -148,13 +152,17 @@
       "evidence": [
         "https://dev.epicgames.com/documentation/en-us/realityscan/model-tools",
         "code/generate_realityscan_cli.py",
-        "code/budgets.json"
+        "code/budgets.json",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@9edc48cf3569727a380fc639ed83a24999ba3a19, realityscan-2026-11-30, RealityScanLearn/2026-11-30/code/generate_realityscan_cli.py"
       ],
       "official_objective": "cli",
       "status_run": "NOT_RUN",
       "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
       "verification": "pushed-on-branch",
-      "code": "code/generate_realityscan_cli.py"
+      "code": "code/generate_realityscan_cli.py",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@9edc48cf3569727a380fc639ed83a24999ba3a19",
+      "branch": "realityscan-2026-11-30",
+      "repo_file": "RealityScanLearn/2026-11-30/code/generate_realityscan_cli.py"
     },
     {
       "id": "rs.rscmd-headless-exec",
@@ -166,13 +174,17 @@
         "https://dev.epicgames.com/documentation/en-us/realityscan/rscmd-command-file",
         "https://dev.epicgames.com/documentation/en-us/realityscan/all-commands",
         "https://dev.epicgames.com/documentation/en-us/realityscan/headless-mode",
-        "code/generate_realityscan_cli.py"
+        "code/generate_realityscan_cli.py",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@9edc48cf3569727a380fc639ed83a24999ba3a19, realityscan-2026-11-30, RealityScanLearn/2026-11-30/code/generate_realityscan_cli.py"
       ],
       "official_objective": "cli",
       "status_run": "NOT_RUN",
       "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
       "verification": "pushed-on-branch",
-      "code": "code/generate_realityscan_cli.py"
+      "code": "code/generate_realityscan_cli.py",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@9edc48cf3569727a380fc639ed83a24999ba3a19",
+      "branch": "realityscan-2026-11-30",
+      "repo_file": "RealityScanLearn/2026-11-30/code/generate_realityscan_cli.py"
     },
     {
       "id": "rs.export-params-xml-fbx-obj",
@@ -184,13 +196,17 @@
         "https://dev.epicgames.com/documentation/en-us/realityscan/model-tools",
         "https://dev.epicgames.com/documentation/en-us/realityscan/installation-linux",
         "https://dev.epicgames.com/community/learning/courses/9Xr/realityscan-introducing-realitycapture-1-2-2/Zalw/realityscan-smoother-export-to-other-tools",
-        "code/generate_realityscan_cli.py"
+        "code/generate_realityscan_cli.py",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@9edc48cf3569727a380fc639ed83a24999ba3a19, realityscan-2026-11-30, RealityScanLearn/2026-11-30/code/generate_realityscan_cli.py"
       ],
       "official_objective": "export",
       "status_run": "NOT_RUN",
       "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
       "verification": "pushed-on-branch",
-      "code": "code/generate_realityscan_cli.py"
+      "code": "code/generate_realityscan_cli.py",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@9edc48cf3569727a380fc639ed83a24999ba3a19",
+      "branch": "realityscan-2026-11-30",
+      "repo_file": "RealityScanLearn/2026-11-30/code/generate_realityscan_cli.py"
     },
     {
       "id": "rs.unity-hdrp-importer-lod-textures",
@@ -200,13 +216,18 @@
       "tag": "pushed-on-branch",
       "evidence": [
         "code/PhotoscannedMeshImporter.cs",
-        "https://dev.epicgames.com/community/learning/courses/9Xr/realityscan-introducing-realitycapture-1-2-2/Zalw/realityscan-smoother-export-to-other-tools"
+        "https://dev.epicgames.com/community/learning/courses/9Xr/realityscan-introducing-realitycapture-1-2-2/Zalw/realityscan-smoother-export-to-other-tools",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@9edc48cf3569727a380fc639ed83a24999ba3a19, realityscan-2026-11-30, RealityScanLearn/2026-11-30/code/PhotoscannedMeshImporter.cs",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@9edc48cf3569727a380fc639ed83a24999ba3a19, realityscan-2026-11-30, Assets/CageSamples/Editor/RealityScan/PhotoscannedMeshImporter.cs"
       ],
       "official_objective": "unity-import",
       "status_run": "NOT_RUN",
       "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
       "verification": "pushed-on-branch",
-      "code": "code/PhotoscannedMeshImporter.cs"
+      "code": "code/PhotoscannedMeshImporter.cs",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@9edc48cf3569727a380fc639ed83a24999ba3a19",
+      "branch": "realityscan-2026-11-30",
+      "repo_file": "RealityScanLearn/2026-11-30/code/PhotoscannedMeshImporter.cs"
     },
     {
       "id": "rs.mesh-qa-orbit-budgets",
@@ -217,13 +238,17 @@
       "evidence": [
         "code/mesh_qa.py",
         "code/budgets.json",
-        "tests/test_mesh_qa.py"
+        "tests/test_mesh_qa.py",
+        "brickbruce1975-ship-it/unity-learn-cage-samples@9edc48cf3569727a380fc639ed83a24999ba3a19, realityscan-2026-11-30, RealityScanLearn/2026-11-30/code/mesh_qa.py"
       ],
       "official_objective": "qa",
       "status_run": "BOX_TESTS_PASSED",
       "orbit": "Not applied in The Orbit. Dev is paused and muted; this lesson is study/code only.",
       "verification": "pushed-on-branch",
-      "code": "code/mesh_qa.py"
+      "code": "code/mesh_qa.py",
+      "repo_sha": "brickbruce1975-ship-it/unity-learn-cage-samples@9edc48cf3569727a380fc639ed83a24999ba3a19",
+      "branch": "realityscan-2026-11-30",
+      "repo_file": "RealityScanLearn/2026-11-30/code/mesh_qa.py"
     },
     {
       "id": "rs.mobile-free-exports",
