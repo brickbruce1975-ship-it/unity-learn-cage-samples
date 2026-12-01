@@ -1,0 +1,27 @@
+{
+  "schema": "cage.orbit_photogrammetry_budgets.v1",
+  "honesty": "These are proposed budgets for The Orbit (Unity 6.5 HDRP night ride) when dev resumes. They are not measured from the paused Orbit project and are not applied-in-Orbit.",
+  "unit": "meters (Unity 1 unit = 1 metre)",
+  "lod_triangle_limits": {
+    "LOD0": 40000,
+    "LOD1": 12000,
+    "LOD2": 4000,
+    "LOD3": 1200
+  },
+  "texture_max_size_px": {
+    "LOD0": 2048,
+    "LOD1": 1024,
+    "LOD2": 512,
+    "LOD3": 256
+  },
+  "uv_min": 0.0,
+  "uv_max": 1.0,
+  "uv_epsilon": 0.001,
+  "extent_min_m": 0.05,
+  "extent_max_m": 50.0,
+  "boundary_loops_warn_above": 0,
+  "notes": [
+    "Hero roadside props should stay at or under LOD0 40k tris and 2K maps so HDRP can hold 60 FPS with the existing hitch work.",
+    "Terrain-scale chunks can exceed extent_max_m; the QA tool flags them for a human check rather than auto-failing."
+  ]
+}

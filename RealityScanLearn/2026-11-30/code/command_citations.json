@@ -1,0 +1,120 @@
+{
+  "schema": "cage.realityscan_cli_citations.v1",
+  "note": "Every command the generator emits is listed here with the official doc URL and a short quote from the fetched page. Commands not listed must not be emitted.",
+  "commands": {
+    "headless": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/all-commands",
+      "quote": "Hides user interface."
+    },
+    "newScene": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/all-commands",
+      "quote": "Create a new empty scene."
+    },
+    "addFolder": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/project-and-image-commands",
+      "quote": "Add all images to the specified folder. To include subdirectories, use the command set with a key appIncSubdirs as follows: -set \"appIncSubdirs=true\"."
+    },
+    "set": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/keys-and-values",
+      "quote": "Use keys and values with the set command to adjust your automated workflow."
+    },
+    "align": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/alignment-commands",
+      "quote": "Use these commands to align and register your images, as well as manipulate components."
+    },
+    "selectMaximalComponent": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/all-commands",
+      "quote": "Select the largest component for further processing."
+    },
+    "setReconstructionRegionAuto": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/reconstruction-commands",
+      "quote": "Set a reconstruction region automatically."
+    },
+    "calculatePreviewModel": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/reconstruction-commands",
+      "quote": "Calculate 3D mesh in the preview quality."
+    },
+    "calculateNormalModel": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/reconstruction-commands",
+      "quote": "Calculate 3D mesh in the normal quality."
+    },
+    "calculateHighModel": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/reconstruction-commands",
+      "quote": "Calculate 3D mesh in the highest quality."
+    },
+    "selectModel": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/model-tools",
+      "quote": "Select a model with the specified name (modelName)."
+    },
+    "renameSelectedModel": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/model-tools",
+      "quote": "Rename the currently selected model."
+    },
+    "duplicateSelectedModel": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/model-tools",
+      "quote": "Duplicate the selected model (including textures)."
+    },
+    "simplify": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/model-tools",
+      "quote": "Simplify a selected model using the current settings (use it without any parameters) to the selected triangle count (targetTriangleCount) or using the settings from the params.xml file."
+    },
+    "smooth": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/model-tools",
+      "quote": "Smooth a selected model using the current settings or the settings from the params.xml file."
+    },
+    "cleanModel": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/model-tools",
+      "quote": "Clean the selected model: remove non-manifold edges and vertices, close small holes, etc."
+    },
+    "closeHoles": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/model-tools",
+      "quote": "Close model holes using the current settings or a specified maximal number of edges (maxEdgesCount)."
+    },
+    "unwrap": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/model-tools",
+      "quote": "Calculate the unwrap of a model using the current settings or the settings from the params.xml (optional parameter)."
+    },
+    "calculateTexture": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/model-tools",
+      "quote": "Calculate texture using the current settings or the settings from the params.xml file (optional parameter)."
+    },
+    "exportModel": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/model-tools",
+      "quote": "Export a model (modelName from the project) as a file (fileName including path and file extension) using the current settings or the settings from the params.xml (optional parameter)."
+    },
+    "exportSelectedModel": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/model-tools",
+      "quote": "Export the selected model as a file (fileName including path and file extension) using the current settings or the settings from the params.xml (optional parameter)."
+    },
+    "save": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/all-commands",
+      "quote": "Save the current project to its original location or save as MyProject.rsproj."
+    },
+    "quit": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/all-commands",
+      "quote": "Quit the application."
+    },
+    "load": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/all-commands",
+      "quote": "Load an existing project from the MyProject.rsproj file."
+    },
+    "execRSCMD": {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/rscmd-command-file",
+      "quote": "You can execute all commands listed in a .rscmd file using the -execRSCMD command. The required parameter is the full path to the .rscmd file."
+    }
+  },
+  "examples_cited": [
+    {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/installation-linux",
+      "quote": "realityscan-cli ... -newScene -addFolder ... -align -selectMaximalComponent -setReconstructionRegionAuto -calculateNormalModel -calculateTexture -save ... -exportModel \"Model 1\" ...model.fbx ...export.xml"
+    },
+    {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/model-tools",
+      "quote": "RealityScan.exe .... -calculateNormalModel -simplify 100000 -smooth -calculateTexture -selectModel \"Model 2\" -exportSelectedModel %MyPath%\\Object.obj %MyPath%\\objParams.xml -save ... -quit"
+    },
+    {
+      "url": "https://dev.epicgames.com/documentation/en-us/realityscan/rscmd-command-file",
+      "quote": "-addFolder C:\\MyFolder\\Images\\ -align -setReconstructionRegionAuto -calculateNormalModel -save C:\\MyFolder\\MyProject.rsproj"
+    }
+  ]
+}

@@ -8,3 +8,6 @@ UserSettings/
 *.csproj
 *.sln
 .DS_Store
+
+__pycache__/
+*.pyc
