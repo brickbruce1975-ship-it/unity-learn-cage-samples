@@ -1,0 +1,4 @@
+[UNTESTED] unity-runtime: Unity Editor compilation and player builds have been verified.
+    no step has tested it yet; find the cheapest action that would
+[CONSISTENT weak] offline-trainer: Portable practice can exercise original scenarios and preserve browser progress without an account.
+    supported at steps [1]
