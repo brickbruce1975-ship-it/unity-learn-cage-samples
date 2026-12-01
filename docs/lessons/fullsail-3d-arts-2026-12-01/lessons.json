@@ -1,0 +1,1267 @@
+{
+  "schema": "cage.course_lessons.v1",
+  "title": "CAGE Lessons Packet \u2014 Full Sail University 3-D Arts Undergraduate Certificate (online)",
+  "written_local": "2026-12-01 12:50 PM America/Chicago",
+  "source_prompt_url": "https://www.fullsail.edu/degree-course-listing/3-d-arts-certificate-online",
+  "honesty": {
+    "applications": "No Full Sail application, Request Info form, Net Price Calculator submission, chat, or phone inquiry was made.",
+    "purchases": "No tuition, software seat, trial, or LaunchBox package was purchased or started.",
+    "accounts": "No Epic, Unity, Adobe, Autodesk, or Full Sail account was created or used.",
+    "course_pages": "Each of the seven course URLs was fetched. Detail pages published name, code, description, and total credit hours only \u2014 no weekly syllabus and no per-course tool list beyond the program-level lists.",
+    "tools_attribution": "Maya, Adobe Substance 3D Painter, Adobe Firefly, PureRef, and Unreal Game Engine are cited only where Full Sail's program page or catalog names them at program level.",
+    "runtime": "Python tools were unit-tested on synthetic OBJ fixtures on this box. The C# audit compiled against Unity stubs (COMPILED_AGAINST_STUBS). NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. COMPILED_AGAINST_UNITY: 0.",
+    "orbit": "The Orbit project was not edited in this pass. Proposed triangle and texel budgets are study defaults, not new measurements of Orbit assets. The 115k OrbitTubeDress figure is a prior CAGE note, not re-measured here.",
+    "scholarship_banner": "Full Sail pages also advertised a Creative Minds Scholarship of up to $40,000 for eligible high school seniors starting a campus bachelor's program in Fall 2027. That offer is not this certificate and is not treated as a tuition offset."
+  },
+  "tag_definitions": {
+    "applied-in-Orbit": "The skill is present in The Orbit desktop project, evidenced by a named commit SHA on a repository.",
+    "pushed-on-branch": "Code for the skill is on a named branch/SHA of a CAGE repo, not necessarily applied in The Orbit.",
+    "applicable-next": "The skill should be used on The Orbit when art/dev work resumes; it is not yet evidenced on an Orbit SHA from this packet.",
+    "not-applicable": "The published course outcome does not map to a current Orbit brief without over-claiming."
+  },
+  "program": {
+    "name_on_course_listing": "3-D Arts Certificate",
+    "name_on_tuition_page": "3-D Arts Undergraduate Certificate",
+    "credential": "Undergraduate certificate (catalog Degree Type: Certificate)",
+    "delivery": "Online (this listing). The catalog also publishes a campus version with the same 22-credit, 28-week sequence. The marketing program page says the certificate is offered on campus and online.",
+    "program_length_weeks": 28,
+    "program_length_source": "Full Sail University Academic Catalog Volume XXXV, Edition 9, 11.23.2026, online 3-D Arts Certificate block (Environment: online, Program Length: 28 weeks).",
+    "schedule_table_label": "The same catalog's Class Schedules table for Undergraduate Certificates \u2014 Campus & Online is headed '7-MONTH COMPLETION'. Both figures are published; this packet does not invent a conversion between them.",
+    "total_credit_hours": 22,
+    "course_count": 7,
+    "sequence_source": "https://www.fullsail.edu/degree-course-listing/3-d-arts-certificate-online and catalog online block (Month 1\u20137).",
+    "tuition_online_total_usd": 10500,
+    "tuition_online_cost_per_credit_hour_usd": 477,
+    "tuition_notes": [
+      "Listed on https://www.fullsail.edu/admissions/tuition-online under Certificate Programs \u2014 Online, row '3-D Arts Undergraduate', ACY 1 $10,500, Total $10,500 (fetched 2026-12-01).",
+      "The 11.23.2026 catalog Tuition Breakdown \u2014 Online lists '3-D Arts Undergraduate Certificate' at $477 cost per credit hour and $10,500 tuition.",
+      "The catalog states: 'Cost per credit hour is the average for the program and may differ per semester.'",
+      "The tuition page and catalog say the listed prices include textbooks, manuals, media, production materials, lab and technology fees, and Project LaunchBox. Future start-date rates are directed to the catalog."
+    ],
+    "tools_named_by_full_sail": {
+      "catalog_and_course_listing_overview": [
+        "Autodesk Maya",
+        "Adobe Firefly",
+        "Adobe Substance 3D Painter"
+      ],
+      "program_page_other_software_taught": [
+        "Adobe Substance",
+        "Autodesk Maya",
+        "PureRef",
+        "Unreal Game Engine"
+      ],
+      "program_page_launchbox_included_components": [
+        "MSI Laptop",
+        "MSI 3-yr Warranty",
+        "Adobe Creative Cloud (Download)",
+        "Microsoft Office 365",
+        "Xencelabs Medium Pen Tablet"
+      ],
+      "launchbox_disclaimer": "The program page says package specifications are subject to change, that some LaunchBox components are distributed during students' second year, and that some components are downloadable items. That boilerplate is quoted as published; this 28-week certificate's exact kit was not further itemized on the pages fetched."
+    },
+    "courses": [
+      {
+        "sequence": 1,
+        "month": 1,
+        "code": "TEM1001",
+        "name": "Technology in the Entertainment and Media Industries",
+        "credits": 4.0,
+        "course_length_weeks": 4,
+        "url": "https://www.fullsail.edu/courses/tem1001"
+      },
+      {
+        "sequence": 2,
+        "month": 2,
+        "code": "CGA121",
+        "name": "3-D Foundations",
+        "credits": 4.0,
+        "course_length_weeks": 4,
+        "url": "https://www.fullsail.edu/courses/cga121"
+      },
+      {
+        "sequence": 3,
+        "month": 3,
+        "code": "DIG1301",
+        "name": "Model Creation",
+        "credits": 4.0,
+        "course_length_weeks": 4,
+        "url": "https://www.fullsail.edu/courses/dig1301"
+      },
+      {
+        "sequence": 4,
+        "month": 4,
+        "code": "GRA1161",
+        "name": "Shading and Lighting",
+        "credits": 4.0,
+        "course_length_weeks": 4,
+        "url": "https://www.fullsail.edu/courses/gra1161"
+      },
+      {
+        "sequence": 5,
+        "month": 5,
+        "code": "CGA101",
+        "name": "Fundamentals of Art I",
+        "credits": 3.0,
+        "course_length_weeks": 4,
+        "url": "https://www.fullsail.edu/courses/cga101"
+      },
+      {
+        "sequence": 6,
+        "month": 6,
+        "code": "3DA155",
+        "name": "Project I: 3-D Arts",
+        "credits": 2.0,
+        "course_length_weeks": 4,
+        "url": "https://www.fullsail.edu/courses/3da155"
+      },
+      {
+        "sequence": 7,
+        "month": 7,
+        "code": "3DA156",
+        "name": "Portfolio I: 3-D Arts",
+        "credits": 1.0,
+        "course_length_weeks": 4,
+        "url": "https://www.fullsail.edu/courses/3da156"
+      }
+    ],
+    "related_urls": {
+      "course_listing_online": "https://www.fullsail.edu/degree-course-listing/3-d-arts-certificate-online",
+      "course_listing_campus": "https://www.fullsail.edu/degree-course-listing/3-d-arts-certificate-campus",
+      "program_page": "https://www.fullsail.edu/degrees/3d-arts-certificate",
+      "tuition_online": "https://www.fullsail.edu/admissions/tuition-online",
+      "catalog": "https://catalog.fullsail.edu/",
+      "catalog_edition": "Volume XXXV, Edition 9, 11.23.2026"
+    }
+  },
+  "existing_cage_packets_mapped": [
+    {
+      "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+      "what": "Unity Certified User: Artist study packet, PR #2 merged",
+      "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+      "branch": "cert-artist-2026-11-30",
+      "merge_sha": "28870fe7282e38d805126fde9590b01c2ad2e0b0"
+    },
+    {
+      "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+      "what": "RealityScan 2026-11-30 lessons packet, PR #4 merged",
+      "sha": "28c75658e03a367b566febc2f7e6735167cf9ad4",
+      "content_sha": "9edc48cf3569727a380fc639ed83a24999ba3a19",
+      "merge_sha": "9212e6741f647aacd15311b4d0600e0cebe87bc6"
+    },
+    {
+      "repo": "brickbruce1975-ship-it/unrealengine",
+      "what": "Unreal learning catalog walk, PR #15 merged",
+      "sha": "35bee7d538b5c63132bd8ce32112e30eecf49d3a"
+    },
+    {
+      "repo": "brickbruce1975-ship-it/unrealengine",
+      "what": "MetaHuman character-and-animation catalog, PR #16 merged",
+      "sha": "cb35d87e125ef32ce94b76f1e5c2cabdf8f483dd"
+    },
+    {
+      "repo": "brickbruce1975-ship-it/unrealengine",
+      "what": "Unreal courses and learning paths packet, PR #17 head",
+      "sha": "b0d963def010672d0127abcfa89759fd22cfb52e"
+    },
+    {
+      "path": "/workspace/unreal-learn-2026-11-30/",
+      "what": "local Unreal catalog walk packet"
+    },
+    {
+      "path": "/workspace/unreal-courses-2026-11-30/",
+      "what": "local Unreal courses packet (includes mesh_lod_triangle_audit.py)"
+    },
+    {
+      "path": "/workspace/metahuman-learn-2026-11-30/",
+      "what": "local MetaHuman packet"
+    },
+    {
+      "path": "/workspace/realityscan-learn-2026-11-30/",
+      "what": "RealityScan 2026-11-30 lessons packet, PR #4 merged",
+      "merge_sha": "9212e6741f647aacd15311b4d0600e0cebe87bc6",
+      "sha": "28c75658e03a367b566febc2f7e6735167cf9ad4"
+    }
+  ],
+  "code": {
+    "tools": [
+      "code/obj_mesh.py",
+      "code/mesh_budget_check.py",
+      "code/lod_ladder.py",
+      "code/texel_density_check.py",
+      "code/MeshLodTexelAudit.cs"
+    ],
+    "tests": "python3 -m unittest tests/test_mesh_tools.py -v  (16 tests, OK)",
+    "py_compile": "OK",
+    "csharp": "mcs against syntax-check/UnityStubs.cs \u2014 COMPILED_AGAINST_STUBS; COMPILED_AGAINST_UNITY: 0",
+    "untested_in_real_dcc": "Unity Editor, Blender, Maya, Substance 3D Painter, Unreal Editor"
+  },
+  "lesson_count_total": 21,
+  "lesson_count_by_tag": {
+    "applicable-next": 15,
+    "not-applicable": 6
+  },
+  "applied_in_Orbit": 0,
+  "lessons": [
+    {
+      "id": "fs3d.tem1001.pipeline-and-org",
+      "course_code": "TEM1001",
+      "course_name": "Technology in the Entertainment and Media Industries",
+      "title": "How media types, tools, and studio structure combine into a professional project",
+      "key_concepts": [
+        "production pipeline",
+        "media types",
+        "organizational structure",
+        "professional technology-based projects"
+      ],
+      "what": "TEM1001, as published, examines how interactive forms, media types, programming languages, and organizational structures are combined to create professional technology-based projects. The useful takeaway for a game art pipeline is the habit of naming owners, inputs, and outputs for each stage \u2014 concept or reference, model, UVs, textures, engine import, in-game check.",
+      "why": "The Orbit already has an art-to-engine path (car, props, dress meshes). A written pipeline makes missing textures and high-triangle meshes a stage failure, not a surprise in a still.",
+      "free_route": [
+        {
+          "title": "Unity Learn home (Unity Essentials and other free paths)",
+          "url": "https://learn.unity.com/",
+          "provider": "Unity Learn"
+        },
+        {
+          "title": "Optimization \u2014 Examining Tools and Techniques",
+          "url": "https://dev.epicgames.com/community/learning/courses/d00/unreal-engine-optimization-examining-tools-and-techniques",
+          "provider": "Epic Developer Community"
+        },
+        {
+          "title": "Epic Developer Community Unreal Engine learning catalog",
+          "url": "https://dev.epicgames.com/community/unreal-engine/learning",
+          "provider": "Epic Developer Community"
+        }
+      ],
+      "maps_to_existing": [
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Set FBX/OBJ importer scale, normals, and material remaps when bringing in a mesh and its textures",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.1.1-import-fbx-obj"
+        },
+        {
+          "packet": "Unreal courses and learning paths 2026-11-30 (PR #17, head b0d963de, later merged)",
+          "title": "Optimization \u2014 Examining Tools and Techniques",
+          "url": "https://dev.epicgames.com/community/learning/courses/d00/unreal-engine-optimization-examining-tools-and-techniques",
+          "repo": "brickbruce1975-ship-it/unrealengine",
+          "sha": "b0d963def010672d0127abcfa89759fd22cfb52e"
+        }
+      ],
+      "tag": "applicable-next",
+      "orbit_use": "Write a short import checklist for the muscle-car, wheels, and props into Unity 6.5 HDRP: scale, material assignment, and a triangle-budget gate before a mesh lands in a night-run still.",
+      "code_tools": [
+        "mesh_budget_check.py"
+      ],
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.tem1001.languages-and-interactive-forms",
+      "course_code": "TEM1001",
+      "course_name": "Technology in the Entertainment and Media Industries",
+      "title": "Survey of programming languages and interactive forms",
+      "key_concepts": [
+        "programming languages",
+        "interactive forms",
+        "media types"
+      ],
+      "what": "The published description says students explore a variety of interactive forms, media types, and programming languages. The course page and catalog do not name specific languages or engines for this certificate section, so this lesson stays a survey, not a language pick for The Orbit.",
+      "why": "Inventing a language list would break the 'never invent data' rule. A general survey is not a brief to change Orbit gameplay code.",
+      "free_route": [
+        {
+          "title": "Unity Learn home (Unity Essentials and other free paths)",
+          "url": "https://learn.unity.com/",
+          "provider": "Unity Learn"
+        },
+        {
+          "title": "Epic Developer Community Unreal Engine learning catalog",
+          "url": "https://dev.epicgames.com/community/unreal-engine/learning",
+          "provider": "Epic Developer Community"
+        }
+      ],
+      "maps_to_existing": [],
+      "tag": "not-applicable",
+      "orbit_use": "Not applicable. The catalog does not tie this survey to Unity or to the coaster car, and Orbit code changes stay behind James's dev rules on the Orbit repo.",
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.tem1001.emerging-tech-judgment",
+      "course_code": "TEM1001",
+      "course_name": "Technology in the Entertainment and Media Industries",
+      "title": "Judge emerging and AI-assisted tools as a complement, not a replacement",
+      "key_concepts": [
+        "emerging technologies",
+        "AI-assisted tools",
+        "Adobe Firefly (program-level)",
+        "artistic judgment"
+      ],
+      "what": "TEM1001 says students learn how emerging technologies are shaping entertainment and media industries. At program level (course listing JSON-LD and catalog overview, not the TEM1001 syllabus itself), Full Sail lists Adobe Firefly and Adobe Substance 3D Painter as AI-assisted or industry-standard tools that students should evaluate and apply as a complement to creative work, not as a substitute for it.",
+      "why": "James's standing rule is free assets only and no spending or generation without his go. This lesson is about how to evaluate a tool, not about running Firefly or buying a seat.",
+      "free_route": [
+        {
+          "title": "Adobe Learn \u2014 Substance 3D tutorials (free to read)",
+          "url": "https://substance3d.adobe.com/tutorials",
+          "provider": "Adobe Learn",
+          "note": "The tutorials are free to view. Adobe Substance 3D Painter is commercial software; this packet does not start a trial or purchase a seat. Blender is the free tool equivalent."
+        },
+        {
+          "title": "Blender official tutorials index",
+          "url": "https://www.blender.org/support/tutorials/",
+          "provider": "Blender Foundation",
+          "note": "The page points at community tutorials and notes that Blender Studio is a paid subscription \u2014 Studio is not part of this free route."
+        },
+        {
+          "title": "Blender download (free and open source)",
+          "url": "https://www.blender.org/download/",
+          "provider": "Blender Foundation"
+        }
+      ],
+      "maps_to_existing": [
+        {
+          "packet": "RealityScan 2026-11-30 lessons packet (PR #4 merged)",
+          "title": "Desktop RealityScan license exceptions and the unpaid path",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "28c75658e03a367b566febc2f7e6735167cf9ad4",
+          "note": "content commit 9edc48cf3569727a380fc639ed83a24999ba3a19"
+        }
+      ],
+      "tag": "applicable-next",
+      "orbit_use": "Keep any AI-assisted look-dev or texture generation for the car or untextured props behind James's explicit go. Prefer Blender plus this packet's texel/material checks on free or already-owned assets.",
+      "code_tools": [
+        "texel_density_check.py"
+      ],
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.tem1001.career-prep",
+      "course_code": "TEM1001",
+      "course_name": "Technology in the Entertainment and Media Industries",
+      "title": "Career preparation in entertainment and media technology",
+      "key_concepts": [
+        "career preparation",
+        "entertainment and media industries"
+      ],
+      "what": "The published description includes how to prepare for careers in this dynamic field. That is a student-career outcome, not an asset-production step.",
+      "why": "The Orbit needs mesh, material, and LOD work, not a career-prep curriculum.",
+      "free_route": [],
+      "maps_to_existing": [],
+      "tag": "not-applicable",
+      "orbit_use": "Not applicable. Career-prep coursework does not change the night/cyan coaster, the car, or the untextured props.",
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.cga121.dcc-interface",
+      "course_code": "CGA121",
+      "course_name": "3-D Foundations",
+      "title": "Learn a DCC interface and controls (Maya in the program; Blender as the free route)",
+      "key_concepts": [
+        "DCC interface",
+        "industry-standard 3D software",
+        "viewport navigation",
+        "object vs edit mode"
+      ],
+      "what": "CGA121 familiarizes students with the fundamentals of creating 2-D and 3-D computer graphics and with the interface and controls of industry-standard software. The program page and catalog name Autodesk Maya at program level; course detail pages do not add a per-course tool list. The free equivalent is Blender plus the official Fundamentals series and manual.",
+      "why": "You cannot fix the car, wheels, or OrbitTubeDress meshes without a DCC you can actually run at no cost.",
+      "free_route": [
+        {
+          "title": "Blender download (free and open source)",
+          "url": "https://www.blender.org/download/",
+          "provider": "Blender Foundation"
+        },
+        {
+          "title": "Blender Fundamentals 2.8 (official Blender channel playlist, produced by Dillon Gu)",
+          "url": "https://www.youtube.com/playlist?list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6",
+          "provider": "Blender Foundation / YouTube"
+        },
+        {
+          "title": "Blender official tutorials index",
+          "url": "https://www.blender.org/support/tutorials/",
+          "provider": "Blender Foundation",
+          "note": "The page points at community tutorials and notes that Blender Studio is a paid subscription \u2014 Studio is not part of this free route."
+        },
+        {
+          "title": "Blender manual \u2014 modeling",
+          "url": "https://docs.blender.org/manual/en/latest/modeling/index.html",
+          "provider": "Blender Foundation"
+        }
+      ],
+      "maps_to_existing": [
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Use the Scene Transform tools and the Transform component as the same local position, rotation, and scale data",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.2.1-transform-tools"
+        }
+      ],
+      "tag": "applicable-next",
+      "orbit_use": "Open the muscle-car and prop meshes in Blender, check scale and transforms, and export clean FBX/OBJ for Unity 6.5 HDRP.",
+      "code_tools": [
+        "mesh_budget_check.py"
+      ],
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.cga121.scene-units-transforms",
+      "course_code": "CGA121",
+      "course_name": "3-D Foundations",
+      "title": "Scene units, scale, and transforms in a 3D scene",
+      "key_concepts": [
+        "scene scale",
+        "world units",
+        "transforms",
+        "2-D and 3-D computer graphics fundamentals"
+      ],
+      "what": "A foundations course that teaches 2-D and 3-D computer graphics has to start with what a unit is, where the origin is, and how a mesh sits in a scene. Full Sail's published text does not spell out 'meters,' but game import work does: Unity and Unreal commonly treat 1 unit as 1 meter. The Artist packet already covers FBX/OBJ importer scale.",
+      "why": "CAGE VISION's v668 notes and earlier hover checks called out the car sitting above the rails. Wrong export scale is a common cause of that class of bug.",
+      "free_route": [
+        {
+          "title": "Blender Fundamentals 2.8 (official Blender channel playlist, produced by Dillon Gu)",
+          "url": "https://www.youtube.com/playlist?list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6",
+          "provider": "Blender Foundation / YouTube"
+        },
+        {
+          "title": "Blender manual \u2014 modeling",
+          "url": "https://docs.blender.org/manual/en/latest/modeling/index.html",
+          "provider": "Blender Foundation"
+        },
+        {
+          "title": "Unity Learn home (Unity Essentials and other free paths)",
+          "url": "https://learn.unity.com/",
+          "provider": "Unity Learn"
+        }
+      ],
+      "maps_to_existing": [
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Set FBX/OBJ importer scale, normals, and material remaps when bringing in a mesh and its textures",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.1.1-import-fbx-obj"
+        },
+        {
+          "packet": "RealityScan 2026-11-30 lessons packet (PR #4 merged)",
+          "title": "mesh_qa.py scale and UV checks on photoscanned meshes",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "28c75658e03a367b566febc2f7e6735167cf9ad4",
+          "note": "content commit 9edc48cf3569727a380fc639ed83a24999ba3a19"
+        }
+      ],
+      "tag": "applicable-next",
+      "orbit_use": "Re-check the muscle-car and wheel export scale against the track (the hover-above-rails issue). Do not guess a new scale in this packet; measure in Unity when James has the Mac back.",
+      "code_tools": [
+        "mesh_budget_check.py"
+      ],
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.cga121.basic-animation",
+      "course_code": "CGA121",
+      "course_name": "3-D Foundations",
+      "title": "Basic animation skills as preparation for later courses",
+      "key_concepts": [
+        "basic animation",
+        "keyframes",
+        "timing"
+      ],
+      "what": "The published CGA121 description says students develop basic animation skills that prepare them for more advanced courses later in the program. The later animation courses (CGA2112 / CGA3112) are not in this 22-credit certificate. The text does not say the certificate itself trains vehicle wheel animation or spline cars.",
+      "why": "The Orbit car is a spline-driven coaster vehicle, not a character-animation exercise. Treating this course as a wheel-spin brief would over-claim.",
+      "free_route": [
+        {
+          "title": "Creative Core pathway \u2014 Animation mission (part of the free Creative Core path)",
+          "url": "https://learn.unity.com/pathway/creative-core",
+          "provider": "Unity Learn"
+        },
+        {
+          "title": "Blender Fundamentals 2.8 (official Blender channel playlist, produced by Dillon Gu)",
+          "url": "https://www.youtube.com/playlist?list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6",
+          "provider": "Blender Foundation / YouTube"
+        }
+      ],
+      "maps_to_existing": [
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Create keyframes in the Animation window and change Curve Editor tangents",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.1.5-animation-curve-tangents"
+        },
+        {
+          "packet": "MetaHuman character-and-animation catalog (PR #16 merged)",
+          "title": "MetaHuman character and animation catalog \u2014 related only as animation study, not as a car-wheel brief",
+          "repo": "brickbruce1975-ship-it/unrealengine",
+          "sha": "cb35d87e125ef32ce94b76f1e5c2cabdf8f483dd",
+          "note": "Closest matches are lighting/look-dev only; this certificate is hard-surface, not MetaHuman character work."
+        }
+      ],
+      "tag": "not-applicable",
+      "orbit_use": "Not applicable as a current Orbit brief. Wheel rotation and car hover are mechanical/art-scale checks, not the basic animation syllabus this course publishes.",
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.dig1301.silhouette-scale-proportion",
+      "course_code": "DIG1301",
+      "course_name": "Model Creation",
+      "title": "Shape, silhouette, scale, proportion, and edge quality on polygon models",
+      "key_concepts": [
+        "polygon surfaces",
+        "silhouette",
+        "scale and proportion",
+        "edge quality",
+        "hard-surface form"
+      ],
+      "what": "DIG1301 teaches computer modeling with polygon surfaces and, in Full Sail's words, leverages the traditional fine-arts principles of shape and silhouette, scale and proportion, and edge quality. That is the language of a readable vehicle and of wheels that should not read as flat black blocks.",
+      "why": "v668 stills showed wheels as flat black blocks outside the body. Silhouette and edge quality are the art test for that defect.",
+      "free_route": [
+        {
+          "title": "Blender manual \u2014 modeling",
+          "url": "https://docs.blender.org/manual/en/latest/modeling/index.html",
+          "provider": "Blender Foundation"
+        },
+        {
+          "title": "Blender Fundamentals 2.8 (official Blender channel playlist, produced by Dillon Gu)",
+          "url": "https://www.youtube.com/playlist?list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6",
+          "provider": "Blender Foundation / YouTube"
+        },
+        {
+          "title": "Optimizing Geometry for Real Time",
+          "url": "https://dev.epicgames.com/community/learning/courses/bW7/unreal-engine-optimizing-geometry-for-real-time",
+          "provider": "Epic Developer Community"
+        }
+      ],
+      "maps_to_existing": [
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Read a mesh as vertices, polygon (triangle) faces, and edges",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.1.4-mesh-components"
+        },
+        {
+          "packet": "Unreal courses and learning paths 2026-11-30 (PR #17, head b0d963de, later merged)",
+          "title": "Optimizing Geometry for Real Time",
+          "url": "https://dev.epicgames.com/community/learning/courses/bW7/unreal-engine-optimizing-geometry-for-real-time",
+          "repo": "brickbruce1975-ship-it/unrealengine",
+          "sha": "b0d963def010672d0127abcfa89759fd22cfb52e"
+        }
+      ],
+      "tag": "applicable-next",
+      "orbit_use": "Rebuild or retopo the muscle-car wheels so they read as wheels in a side still, with a silhouette and tire/rim thickness that matches reference, not a black box.",
+      "code_tools": [
+        "mesh_budget_check.py"
+      ],
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.dig1301.efficient-poly-strategy",
+      "course_code": "DIG1301",
+      "course_name": "Model Creation",
+      "title": "Efficient polygon strategy for games \u2014 budgets, density, and LODs",
+      "key_concepts": [
+        "modeling tool strategy",
+        "efficient virtual models",
+        "games vs film density",
+        "LOD ladders",
+        "triangle budgets"
+      ],
+      "what": "The course introduces a variety of modeling tools, the capabilities of each, and strategies for efficiently creating virtual models for animation, film, and games. Film density and game density are not the same. A mesh that is fine as a hero close-up can be a hitch risk if seven copies sit at 115k triangles with no LODs.",
+      "why": "CAGE already recorded seven OrbitTubeDress pieces at 115k triangles each and no lower-detail versions. v668 also recorded CPU frame spikes.",
+      "free_route": [
+        {
+          "title": "Optimizing Geometry for Real Time",
+          "url": "https://dev.epicgames.com/community/learning/courses/bW7/unreal-engine-optimizing-geometry-for-real-time",
+          "provider": "Epic Developer Community"
+        },
+        {
+          "title": "Optimization \u2014 Examining Tools and Techniques",
+          "url": "https://dev.epicgames.com/community/learning/courses/d00/unreal-engine-optimization-examining-tools-and-techniques",
+          "provider": "Epic Developer Community"
+        },
+        {
+          "title": "7 Essential Rules for Preparing Models for Nanite in Unreal Engine 5",
+          "url": "https://dev.epicgames.com/community/learning/tutorials/7xG1b/7-essential-rules-for-preparing-models-for-nanite-in-unreal-engine-5",
+          "provider": "Epic Developer Community"
+        },
+        {
+          "title": "Unreal Performance Optimization Learning Path",
+          "url": "https://dev.epicgames.com/community/learning/paths/Rkk/unreal-engine-unreal-performance-optimization-learning-path",
+          "provider": "Epic Developer Community"
+        },
+        {
+          "title": "Blender manual \u2014 modeling",
+          "url": "https://docs.blender.org/manual/en/latest/modeling/index.html",
+          "provider": "Blender Foundation"
+        }
+      ],
+      "maps_to_existing": [
+        {
+          "packet": "Unreal courses and learning paths 2026-11-30 (PR #17, head b0d963de, later merged)",
+          "title": "Optimizing Geometry for Real Time \u2014 mesh_lod_triangle_audit.py",
+          "url": "https://dev.epicgames.com/community/learning/courses/bW7/unreal-engine-optimizing-geometry-for-real-time",
+          "repo": "brickbruce1975-ship-it/unrealengine",
+          "sha": "b0d963def010672d0127abcfa89759fd22cfb52e"
+        },
+        {
+          "packet": "Unreal courses and learning paths 2026-11-30 (PR #17, head b0d963de, later merged)",
+          "title": "Optimization \u2014 Examining Tools and Techniques",
+          "url": "https://dev.epicgames.com/community/learning/courses/d00/unreal-engine-optimization-examining-tools-and-techniques",
+          "repo": "brickbruce1975-ship-it/unrealengine",
+          "sha": "b0d963def010672d0127abcfa89759fd22cfb52e"
+        },
+        {
+          "packet": "Unreal learning catalog walk (PR #15 merged)",
+          "title": "7 Essential Rules for Preparing Models for Nanite in Unreal Engine 5",
+          "url": "https://dev.epicgames.com/community/learning/tutorials/7xG1b/7-essential-rules-for-preparing-models-for-nanite-in-unreal-engine-5",
+          "repo": "brickbruce1975-ship-it/unrealengine",
+          "sha": "35bee7d538b5c63132bd8ce32112e30eecf49d3a"
+        },
+        {
+          "packet": "RealityScan 2026-11-30 lessons packet (PR #4 merged)",
+          "title": "mesh_qa.py triangle and scale budgets",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "28c75658e03a367b566febc2f7e6735167cf9ad4",
+          "note": "content commit 9edc48cf3569727a380fc639ed83a24999ba3a19"
+        }
+      ],
+      "tag": "applicable-next",
+      "orbit_use": "Run mesh_budget_check.py and lod_ladder.py on exported OrbitTubeDress and car/prop meshes. Build a real LOD1/LOD2 in Blender (the packet's grid clusterer is only a practice stand-in) and attach Unity LODGroups. Target: those 115k dress pieces no longer sit at full density in the distance.",
+      "code_tools": [
+        "mesh_budget_check.py",
+        "lod_ladder.py",
+        "MeshLodTexelAudit.cs"
+      ],
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.dig1301.hard-surface-topology",
+      "course_code": "DIG1301",
+      "course_name": "Model Creation",
+      "title": "Hard-surface topology for vehicles and props",
+      "key_concepts": [
+        "polygon modeling tools",
+        "edge flow",
+        "hard-surface topology",
+        "supporting loops"
+      ],
+      "what": "Model Creation is a polygon-surface course aimed at virtual models for animation, film, and games. Combined with Project I later in the certificate (hard-surface replicas from reference), the craft to take away is clean hard-surface topology: supporting loops, even faces where the surface must shade smoothly, and no leftover interior faces.",
+      "why": "The Orbit car is a hard-surface muscle car. Props that shade as flat colored quads may be undershaded, untextured, or under-modeled.",
+      "free_route": [
+        {
+          "title": "Blender manual \u2014 modeling",
+          "url": "https://docs.blender.org/manual/en/latest/modeling/index.html",
+          "provider": "Blender Foundation"
+        },
+        {
+          "title": "Blender Fundamentals 2.8 (official Blender channel playlist, produced by Dillon Gu)",
+          "url": "https://www.youtube.com/playlist?list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6",
+          "provider": "Blender Foundation / YouTube"
+        },
+        {
+          "title": "Optimizing Geometry for Real Time",
+          "url": "https://dev.epicgames.com/community/learning/courses/bW7/unreal-engine-optimizing-geometry-for-real-time",
+          "provider": "Epic Developer Community"
+        }
+      ],
+      "maps_to_existing": [
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Prototype a scene as a grey box from primitives or cheap low-poly meshes before spending art time",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.2.2-greybox-primitives"
+        },
+        {
+          "packet": "Unreal courses and learning paths 2026-11-30 (PR #17, head b0d963de, later merged)",
+          "title": "Optimizing Geometry for Real Time",
+          "url": "https://dev.epicgames.com/community/learning/courses/bW7/unreal-engine-optimizing-geometry-for-real-time",
+          "repo": "brickbruce1975-ship-it/unrealengine",
+          "sha": "b0d963def010672d0127abcfa89759fd22cfb52e"
+        }
+      ],
+      "tag": "applicable-next",
+      "orbit_use": "Retopo or replace the car body and the flat orange/beige/pink prop quads so they have game-ready hard-surface topology before another texture pass.",
+      "code_tools": [
+        "mesh_budget_check.py"
+      ],
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.gra1161.lighting-mood-atmosphere",
+      "course_code": "GRA1161",
+      "course_name": "Shading and Lighting",
+      "title": "Mood, lighting, shadows, and atmosphere that match a real scene",
+      "key_concepts": [
+        "mood and lighting",
+        "shadows",
+        "atmosphere",
+        "look and feel",
+        "real-world lighting observation"
+      ],
+      "what": "GRA1161 investigates how mood and lighting, look and feel, shadows and shading, and reflections and atmospheres bring scenes and models to life, and it asks students to develop an eye for lighting modeled objects and scenes that parallel the real world.",
+      "why": "The Orbit is a Unity 6.5 HDRP night/cyan show. v668 stills called out a flat grey sky void behind the city dome and a low-contrast results card over the car.",
+      "free_route": [
+        {
+          "title": "Creative Core: Lighting",
+          "url": "https://learn.unity.com/course/creative-core-lighting?version=6.3",
+          "provider": "Unity Learn"
+        },
+        {
+          "title": "Introduction to Lighting (Unreal Engine course)",
+          "url": "https://dev.epicgames.com/community/learning/courses/651/unreal-engine-introduction-to-lighting",
+          "provider": "Epic Developer Community"
+        },
+        {
+          "title": "Blender official tutorials index",
+          "url": "https://www.blender.org/support/tutorials/",
+          "provider": "Blender Foundation",
+          "note": "The page points at community tutorials and notes that Blender Studio is a paid subscription \u2014 Studio is not part of this free route."
+        }
+      ],
+      "maps_to_existing": [
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Identify directional, point, spot, and area lights, and the shadow and range settings that go with each",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.3.2-light-shapes-and-shadows"
+        },
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Given a scenario, choose Built-in, URP, or HDRP, and keep materials on that pipeline",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.3.4-choose-render-pipeline"
+        },
+        {
+          "packet": "Unreal learning catalog walk (PR #15 merged)",
+          "title": "Introduction to Lighting",
+          "url": "https://dev.epicgames.com/community/learning/courses/651/unreal-engine-introduction-to-lighting",
+          "repo": "brickbruce1975-ship-it/unrealengine",
+          "sha": "35bee7d538b5c63132bd8ce32112e30eecf49d3a"
+        },
+        {
+          "packet": "Unreal courses and learning paths 2026-11-30 (PR #17, head b0d963de, later merged)",
+          "title": "filtered catalog lighting/materials group (19 title matches in the courses packet)",
+          "repo": "brickbruce1975-ship-it/unrealengine",
+          "sha": "b0d963def010672d0127abcfa89759fd22cfb52e"
+        }
+      ],
+      "tag": "applicable-next",
+      "orbit_use": "In HDRP, relight the night/cyan stage so the upper-left sky is not a grey void and so the car still reads against the city dome. This is lighting work, not a weather-sound change (weather sounds stay off).",
+      "code_tools": [],
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.gra1161.texturing-lookdev",
+      "course_code": "GRA1161",
+      "course_name": "Shading and Lighting",
+      "title": "Texturing and look-dev so models do not ship as flat untextured quads",
+      "key_concepts": [
+        "texturing",
+        "look and feel",
+        "surface observation",
+        "material assignment"
+      ],
+      "what": "The course says students will develop an eye for texturing and lighting modeled objects and scenes that parallel the real world. At program level the tools named for that work are Adobe Substance 3D Painter (and Adobe Substance on the LaunchBox software list). The free tool path is Blender's shading nodes plus Unity HDRP/Lit materials; Substance tutorials may be read for free without buying Painter.",
+      "why": "v668 carried untextured props from v667: mint slab, flat orange/beige/pink quads, a teal panel, and a white stick prop.",
+      "free_route": [
+        {
+          "title": "Adobe Learn \u2014 Substance 3D tutorials (free to read)",
+          "url": "https://substance3d.adobe.com/tutorials",
+          "provider": "Adobe Learn",
+          "note": "The tutorials are free to view. Adobe Substance 3D Painter is commercial software; this packet does not start a trial or purchase a seat. Blender is the free tool equivalent."
+        },
+        {
+          "title": "Blender manual \u2014 materials and shading",
+          "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/index.html",
+          "provider": "Blender Foundation"
+        },
+        {
+          "title": "Creative Core: Shaders and materials",
+          "url": "https://learn.unity.com/course/creative-core-shaders-and-materials",
+          "provider": "Unity Learn"
+        }
+      ],
+      "maps_to_existing": [
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Edit a Standard Shader material's albedo, specular, transparency, and normal \u2014 and do not confuse it with URP/Lit",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.3.1-standard-shader-properties"
+        },
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Set FBX/OBJ importer scale, normals, and material remaps when bringing in a mesh and its textures",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.1.1-import-fbx-obj"
+        },
+        {
+          "packet": "Unreal learning catalog walk (PR #15 merged)",
+          "title": "A Deep Dive on Substrate Materials",
+          "url": "https://dev.epicgames.com/community/learning/courses/Emv/unreal-engine-a-deep-dive-on-substrate-materials",
+          "repo": "brickbruce1975-ship-it/unrealengine",
+          "sha": "35bee7d538b5c63132bd8ce32112e30eecf49d3a"
+        }
+      ],
+      "tag": "applicable-next",
+      "orbit_use": "Assign real HDRP materials and albedo/normal maps to the mint slab, the flat colored quads, the teal panel, and the white stick prop so a t70/t95 still no longer shows raw untextured color planes.",
+      "code_tools": [
+        "texel_density_check.py",
+        "MeshLodTexelAudit.cs"
+      ],
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.gra1161.texel-density-and-uvs",
+      "course_code": "GRA1161",
+      "course_name": "Shading and Lighting",
+      "title": "Consistent texel density and complete UVs",
+      "key_concepts": [
+        "UVs",
+        "texel density",
+        "texture resolution",
+        "collapsed UV islands"
+      ],
+      "what": "The published course text talks about surface lighting and texturing; it does not use the words 'texel density.' The skill is the practical way to make textures 'parallel the real world' across a car, wheels, and nearby props: even px-per-world-unit, no missing UVs, no collapsed islands, and no material that references a map file that is not on disk.",
+      "why": "Missing textures and uneven density are why some Orbit props read as flat color and why a 2K map on a huge quad still looks muddy.",
+      "free_route": [
+        {
+          "title": "Blender manual \u2014 modeling",
+          "url": "https://docs.blender.org/manual/en/latest/modeling/index.html",
+          "provider": "Blender Foundation"
+        },
+        {
+          "title": "Adobe Learn \u2014 Substance 3D tutorials (free to read)",
+          "url": "https://substance3d.adobe.com/tutorials",
+          "provider": "Adobe Learn",
+          "note": "The tutorials are free to view. Adobe Substance 3D Painter is commercial software; this packet does not start a trial or purchase a seat. Blender is the free tool equivalent."
+        },
+        {
+          "title": "Creative Core: Shaders and materials",
+          "url": "https://learn.unity.com/course/creative-core-shaders-and-materials",
+          "provider": "Unity Learn"
+        }
+      ],
+      "maps_to_existing": [
+        {
+          "packet": "RealityScan 2026-11-30 lessons packet (PR #4 merged)",
+          "title": "mesh_qa.py UV checks",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "28c75658e03a367b566febc2f7e6735167cf9ad4",
+          "note": "content commit 9edc48cf3569727a380fc639ed83a24999ba3a19"
+        },
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Set FBX/OBJ importer scale, normals, and material remaps when bringing in a mesh and its textures",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.1.1-import-fbx-obj"
+        }
+      ],
+      "tag": "applicable-next",
+      "orbit_use": "Run texel_density_check.py on exported car, wheel, and prop OBJs (and MeshLodTexelAudit in Unity once James allows an Editor compile). Flag missing UVs and maps on the untextured props; pick one target px/m range and stick to it across the car set.",
+      "code_tools": [
+        "texel_density_check.py",
+        "MeshLodTexelAudit.cs"
+      ],
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.gra1161.reflections-and-materials",
+      "course_code": "GRA1161",
+      "course_name": "Shading and Lighting",
+      "title": "Reflections, shading, and material response on car paint and wheels",
+      "key_concepts": [
+        "reflections",
+        "shading",
+        "material response",
+        "car paint",
+        "HDRP Lit / shader graphs"
+      ],
+      "what": "GRA1161 explicitly includes reflections and atmospheres as well as shadows and shading. For a night/cyan muscle car that means a paint material with a controlled specular/clearcoat-style response (in whatever HDRP features James already has) and rims that are not unlit black blocks.",
+      "why": "Wheels currently render as flat black blocks. Some of that is mesh, some is material.",
+      "free_route": [
+        {
+          "title": "Creative Core: Shaders and materials",
+          "url": "https://learn.unity.com/course/creative-core-shaders-and-materials",
+          "provider": "Unity Learn"
+        },
+        {
+          "title": "Blender manual \u2014 materials and shading",
+          "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/index.html",
+          "provider": "Blender Foundation"
+        },
+        {
+          "title": "Adobe Learn \u2014 Substance 3D tutorials (free to read)",
+          "url": "https://substance3d.adobe.com/tutorials",
+          "provider": "Adobe Learn",
+          "note": "The tutorials are free to view. Adobe Substance 3D Painter is commercial software; this packet does not start a trial or purchase a seat. Blender is the free tool equivalent."
+        },
+        {
+          "title": "Introduction to Lighting (Unreal Engine course)",
+          "url": "https://dev.epicgames.com/community/learning/courses/651/unreal-engine-introduction-to-lighting",
+          "provider": "Epic Developer Community"
+        }
+      ],
+      "maps_to_existing": [
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Edit a Standard Shader material's albedo, specular, transparency, and normal",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.3.1-standard-shader-properties"
+        },
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Choose Built-in, URP, or HDRP, and keep materials on that pipeline",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.3.4-choose-render-pipeline"
+        },
+        {
+          "packet": "Unreal learning catalog walk (PR #15 merged)",
+          "title": "Introduction to Lighting",
+          "url": "https://dev.epicgames.com/community/learning/courses/651/unreal-engine-introduction-to-lighting",
+          "repo": "brickbruce1975-ship-it/unrealengine",
+          "sha": "35bee7d538b5c63132bd8ce32112e30eecf49d3a"
+        }
+      ],
+      "tag": "applicable-next",
+      "orbit_use": "Build an HDRP car-paint and tire/rim material pair so the wheels and body pick up the cyan night lighting instead of reading as black or untextured blocks.",
+      "code_tools": [
+        "texel_density_check.py"
+      ],
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.cga101.visual-language",
+      "course_code": "CGA101",
+      "course_name": "Fundamentals of Art I",
+      "title": "The language of visual arts: composition, form, value, and color",
+      "key_concepts": [
+        "visual language",
+        "composition",
+        "form",
+        "value",
+        "color"
+      ],
+      "what": "CGA101 introduces students to the language of visual arts. The published description does not list a weekly medium (it says a variety of media, based on industry interests and skill level). The transferable core is composition, form, value, and color \u2014 the same terms used to judge a night still.",
+      "why": "Orbit stills are the review surface. A grey void, a low-contrast results card, and a cyan grade that fights the car are visual-language problems as much as engine problems.",
+      "free_route": [
+        {
+          "title": "Creative Core: Lighting",
+          "url": "https://learn.unity.com/course/creative-core-lighting?version=6.3",
+          "provider": "Unity Learn"
+        },
+        {
+          "title": "Creative Core: Shaders and materials",
+          "url": "https://learn.unity.com/course/creative-core-shaders-and-materials",
+          "provider": "Unity Learn"
+        },
+        {
+          "title": "Blender official tutorials index",
+          "url": "https://www.blender.org/support/tutorials/",
+          "provider": "Blender Foundation",
+          "note": "The page points at community tutorials and notes that Blender Studio is a paid subscription \u2014 Studio is not part of this free route."
+        }
+      ],
+      "maps_to_existing": [
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Build a post-processing grade as a named Volume profile, one override at a time",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.adj-post-processing-volume"
+        },
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Set up a single camera: perspective vs isometric/orthographic, FOV, clip planes, background, and culling mask",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.3.3-single-camera-setup"
+        }
+      ],
+      "tag": "applicable-next",
+      "orbit_use": "Use composition and value checks on the next night/cyan still set: the car should be the readable subject, the STAGE card should not sit over the car at low contrast, and the sky should not collapse to a grey void.",
+      "code_tools": [],
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.cga101.critique-collaboration",
+      "course_code": "CGA101",
+      "course_name": "Fundamentals of Art I",
+      "title": "Peer critique, mentoring, and small-group collaboration as a class format",
+      "key_concepts": [
+        "peer critiques",
+        "mentoring",
+        "specialized workshops",
+        "small-group collaboration"
+      ],
+      "what": "The published course includes discussions, peer critiques, mentoring, specialized workshops, and small-group collaboration. That is a classroom format. CAGE VISION stills review is a related habit, but it is not this course and should not be described as equivalent credit.",
+      "why": "Over-claiming a classroom format as an Orbit system would invent a mapping that the catalog does not make.",
+      "free_route": [],
+      "maps_to_existing": [],
+      "tag": "not-applicable",
+      "orbit_use": "Not applicable as a course-equivalent. Keep using CAGE VISION stills review as our own process; do not treat it as Full Sail critique credit.",
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.3da155.hard-surface-from-reference",
+      "course_code": "3DA155",
+      "course_name": "Project I: 3-D Arts",
+      "title": "Replica of a hard-surface model from reference",
+      "key_concepts": [
+        "hard-surface modeling",
+        "reference material",
+        "replica modeling",
+        "project-based production"
+      ],
+      "what": "Project I asks students to apply artistic skills and technical knowledge to create a replica of hard-surface models based on reference material. That is the brief for a muscle car and for wheels that match a reference photo or orthographic, not a guessed box.",
+      "why": "The car and wheels are the hero hard-surface assets in The Orbit. A reference-backed replica is the right production move.",
+      "free_route": [
+        {
+          "title": "Blender manual \u2014 modeling",
+          "url": "https://docs.blender.org/manual/en/latest/modeling/index.html",
+          "provider": "Blender Foundation"
+        },
+        {
+          "title": "Blender Fundamentals 2.8 (official Blender channel playlist, produced by Dillon Gu)",
+          "url": "https://www.youtube.com/playlist?list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6",
+          "provider": "Blender Foundation / YouTube"
+        },
+        {
+          "title": "Optimizing Geometry for Real Time",
+          "url": "https://dev.epicgames.com/community/learning/courses/bW7/unreal-engine-optimizing-geometry-for-real-time",
+          "provider": "Epic Developer Community"
+        }
+      ],
+      "maps_to_existing": [
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Prototype a scene as a grey box from primitives or cheap low-poly meshes before spending art time",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.2.2-greybox-primitives"
+        },
+        {
+          "packet": "Unreal courses and learning paths 2026-11-30 (PR #17, head b0d963de, later merged)",
+          "title": "Optimizing Geometry for Real Time",
+          "url": "https://dev.epicgames.com/community/learning/courses/bW7/unreal-engine-optimizing-geometry-for-real-time",
+          "repo": "brickbruce1975-ship-it/unrealengine",
+          "sha": "b0d963def010672d0127abcfa89759fd22cfb52e"
+        }
+      ],
+      "tag": "applicable-next",
+      "orbit_use": "Model or retopo the muscle car and wheels from named reference sheets, then import into Unity 6.5 HDRP and compare a side still to the reference \u2014 not to the current black-block wheels.",
+      "code_tools": [
+        "mesh_budget_check.py"
+      ],
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.3da155.production-constraints",
+      "course_code": "3DA155",
+      "course_name": "Project I: 3-D Arts",
+      "title": "Production deadlines and constraints: triangle, LOD, and texture budgets",
+      "key_concepts": [
+        "production deadlines",
+        "production constraints",
+        "triangle budgets",
+        "LOD",
+        "texture size"
+      ],
+      "what": "The published course provides experience with production deadlines and constraints. In a real-time game those constraints are concrete: triangle budgets, LOD ladders, texture sizes, and a hitch budget. This packet's checkers exist to make those constraints visible on exported meshes.",
+      "why": "OrbitTubeDress at 115k tris \u00d7 7 with no LODs is a constraint miss. v668 recorded a 5.5 s stall on stage 1 and CPU spikes up to 341 ms.",
+      "free_route": [
+        {
+          "title": "Optimizing Geometry for Real Time",
+          "url": "https://dev.epicgames.com/community/learning/courses/bW7/unreal-engine-optimizing-geometry-for-real-time",
+          "provider": "Epic Developer Community"
+        },
+        {
+          "title": "Optimization \u2014 Examining Tools and Techniques",
+          "url": "https://dev.epicgames.com/community/learning/courses/d00/unreal-engine-optimization-examining-tools-and-techniques",
+          "provider": "Epic Developer Community"
+        },
+        {
+          "title": "Unreal Performance Optimization Learning Path",
+          "url": "https://dev.epicgames.com/community/learning/paths/Rkk/unreal-engine-unreal-performance-optimization-learning-path",
+          "provider": "Epic Developer Community"
+        },
+        {
+          "title": "7 Essential Rules for Preparing Models for Nanite in Unreal Engine 5",
+          "url": "https://dev.epicgames.com/community/learning/tutorials/7xG1b/7-essential-rules-for-preparing-models-for-nanite-in-unreal-engine-5",
+          "provider": "Epic Developer Community"
+        }
+      ],
+      "maps_to_existing": [
+        {
+          "packet": "Unreal courses and learning paths 2026-11-30 (PR #17, head b0d963de, later merged)",
+          "title": "Optimizing Geometry for Real Time",
+          "url": "https://dev.epicgames.com/community/learning/courses/bW7/unreal-engine-optimizing-geometry-for-real-time",
+          "repo": "brickbruce1975-ship-it/unrealengine",
+          "sha": "b0d963def010672d0127abcfa89759fd22cfb52e"
+        },
+        {
+          "packet": "Unreal courses and learning paths 2026-11-30 (PR #17, head b0d963de, later merged)",
+          "title": "Unreal Performance Optimization Learning Path",
+          "url": "https://dev.epicgames.com/community/learning/paths/Rkk/unreal-engine-unreal-performance-optimization-learning-path",
+          "repo": "brickbruce1975-ship-it/unrealengine",
+          "sha": "b0d963def010672d0127abcfa89759fd22cfb52e"
+        },
+        {
+          "packet": "RealityScan 2026-11-30 lessons packet (PR #4 merged)",
+          "title": "mesh_qa.py budgets",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "28c75658e03a367b566febc2f7e6735167cf9ad4",
+          "note": "content commit 9edc48cf3569727a380fc639ed83a24999ba3a19"
+        }
+      ],
+      "tag": "applicable-next",
+      "orbit_use": "Set a written triangle cap and LOD requirement for dress meshes and props before the next Orbit art import. Use mesh_budget_check.py and lod_ladder.py on the exports; do not promote a mesh that is over cap with no LOD1.",
+      "code_tools": [
+        "mesh_budget_check.py",
+        "lod_ladder.py",
+        "MeshLodTexelAudit.cs"
+      ],
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.3da155.portfolio-assessment-format",
+      "course_code": "3DA155",
+      "course_name": "Project I: 3-D Arts",
+      "title": "Summative and formative portfolio assessments as a course structure",
+      "key_concepts": [
+        "summative assessment",
+        "formative assessment",
+        "portfolio assessment"
+      ],
+      "what": "The published description says the course combines hands-on learning with summative and formative portfolio assessments. That is Full Sail's grading structure, not an Orbit deliverable.",
+      "why": "We already review stills. We should not pretend those reviews are this course's assessments.",
+      "free_route": [],
+      "maps_to_existing": [],
+      "tag": "not-applicable",
+      "orbit_use": "Not applicable. Institutional assessment format does not change the coaster, the car, or the dress meshes.",
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.3da156.production-pipeline-qa",
+      "course_code": "3DA156",
+      "course_name": "Portfolio I: 3-D Arts",
+      "title": "Refine a modeling asset inside a proper production pipeline",
+      "key_concepts": [
+        "production pipeline",
+        "asset refinement",
+        "naming",
+        "export",
+        "LOD",
+        "UVs",
+        "materials",
+        "QA"
+      ],
+      "what": "Portfolio I says students will create and refine a modeling asset working within the proper production pipeline, based on the production knowledge from Project I. The pipeline to practice for The Orbit is: reference \u2192 model \u2192 UVs \u2192 textures \u2192 LOD ladder \u2192 engine import \u2192 stills QA.",
+      "why": "This is the close of the certificate and the close of an Orbit art fix: the asset is not done when the DCC file looks fine, only when the in-engine still holds up.",
+      "free_route": [
+        {
+          "title": "Creative Core: Shaders and materials",
+          "url": "https://learn.unity.com/course/creative-core-shaders-and-materials",
+          "provider": "Unity Learn"
+        },
+        {
+          "title": "Optimizing Geometry for Real Time",
+          "url": "https://dev.epicgames.com/community/learning/courses/bW7/unreal-engine-optimizing-geometry-for-real-time",
+          "provider": "Epic Developer Community"
+        },
+        {
+          "title": "Optimization \u2014 Examining Tools and Techniques",
+          "url": "https://dev.epicgames.com/community/learning/courses/d00/unreal-engine-optimization-examining-tools-and-techniques",
+          "provider": "Epic Developer Community"
+        },
+        {
+          "title": "Blender manual \u2014 modeling",
+          "url": "https://docs.blender.org/manual/en/latest/modeling/index.html",
+          "provider": "Blender Foundation"
+        },
+        {
+          "title": "Adobe Learn \u2014 Substance 3D tutorials (free to read)",
+          "url": "https://substance3d.adobe.com/tutorials",
+          "provider": "Adobe Learn",
+          "note": "The tutorials are free to view. Adobe Substance 3D Painter is commercial software; this packet does not start a trial or purchase a seat. Blender is the free tool equivalent."
+        }
+      ],
+      "maps_to_existing": [
+        {
+          "packet": "Unity Certified User: Artist study packet (PR #2 merged)",
+          "title": "Set FBX/OBJ importer scale, normals, and material remaps",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "97fd436648bc74a78d7260ab0576dcc892fdd554",
+          "note": "ucu.artist.1.1-import-fbx-obj"
+        },
+        {
+          "packet": "Unreal courses and learning paths 2026-11-30 (PR #17, head b0d963de, later merged)",
+          "title": "Optimizing Geometry for Real Time",
+          "url": "https://dev.epicgames.com/community/learning/courses/bW7/unreal-engine-optimizing-geometry-for-real-time",
+          "repo": "brickbruce1975-ship-it/unrealengine",
+          "sha": "b0d963def010672d0127abcfa89759fd22cfb52e"
+        },
+        {
+          "packet": "RealityScan 2026-11-30 lessons packet (PR #4 merged)",
+          "title": "PhotoscannedMeshImporter and mesh_qa pipeline",
+          "repo": "brickbruce1975-ship-it/unity-learn-cage-samples",
+          "sha": "28c75658e03a367b566febc2f7e6735167cf9ad4",
+          "note": "content commit 9edc48cf3569727a380fc639ed83a24999ba3a19"
+        }
+      ],
+      "tag": "applicable-next",
+      "orbit_use": "Run the packet checkers on the car, wheels, untextured props, and OrbitTubeDress exports, then import into Unity 6.5 HDRP with materials and LODGroups, and take on/off stills once the Mac is back with disk free.",
+      "code_tools": [
+        "mesh_budget_check.py",
+        "lod_ladder.py",
+        "texel_density_check.py",
+        "MeshLodTexelAudit.cs"
+      ],
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    },
+    {
+      "id": "fs3d.3da156.portfolio-showcase",
+      "course_code": "3DA156",
+      "course_name": "Portfolio I: 3-D Arts",
+      "title": "Showcase an art asset in a student portfolio",
+      "key_concepts": [
+        "portfolio presentation",
+        "showcase",
+        "student portfolio"
+      ],
+      "what": "The published course 'allows students to showcase an art asset' from Project I. That is a portfolio-presentation outcome for the certificate, not a ship step for The Orbit.",
+      "why": "James asked to learn the certificate and apply the craft in Orbit, not to build a Full Sail student reel.",
+      "free_route": [],
+      "maps_to_existing": [],
+      "tag": "not-applicable",
+      "orbit_use": "Not applicable. A student-portfolio showcase is not an Orbit stills or flag-promotion task.",
+      "status_run": "NOT_RUN in Unity, Blender, Maya, Substance, or Unreal. Box tests cover only the packet's Python tools and a C# stub compile.",
+      "verification": "quoted from Full Sail course pages and catalog Vol. XXXV Ed. 9 (11.23.2026); free-route URLs fetched or already cited in prior CAGE packets"
+    }
+  ]
+}
